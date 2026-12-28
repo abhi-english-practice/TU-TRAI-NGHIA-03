@@ -1,0 +1,5537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antonyms Practice — THPT Quốc Gia English (Code 003) · © MS. UYEN English</title>
+  <meta name="author" content="MS. UYEN English" />
+  <meta name="copyright" content="© 2026 MS. UYEN English. All Rights Reserved." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== WARM CHICKEN-FAT YELLOW ("VÀNG MỠ GÀ") & IVORY CREAM THEME ===== */
+    :root {
+      /* Deep Warm Golden-Umber Frame */
+      --umber-bg: #1B1506;
+      --umber-hero: #2B2108;
+      --umber-hero-2: #3A2C0B;
+      --umber-bar: #241B06;
+      --umber-border: #5E4B18;
+
+      /* Signature Vàng Mỡ Gà Accents */
+      --moga-main: #D4A017;
+      --moga-bright: #E8BC34;
+      --moga-hover: #F2C94C;
+      --moga-deep: #A67B0C;
+      --moga-ink: #1F1703;
+      --moga-soft: #FFF4C4;
+      --moga-soft-2: #FCEB9E;
+      --moga-ring: #E8BC34;
+      --moga-glow: rgba(232, 188, 52, 0.24);
+
+      /* Ivory Cream Surfaces */
+      --cream-card: #FFFDF4;
+      --cream-panel: #FBF5E4;
+      --cream-soft: #F3E9CB;
+      --tan-border: #E5D49E;
+      --tan-strong: #CEB368;
+
+      /* Typography */
+      --ink: #2A2008;
+      --ink-muted: #6E5B2A;
+      --ink-light: #FFF8E1;
+      --ink-light-muted: #DAC895;
+
+      /* Semantic Status Colors */
+      --good: #1F6E43;
+      --good-bg: #E4F4EC;
+      --good-border: #338F5B;
+      --bad: #9E2434;
+      --bad-bg: #FDE9EC;
+      --bad-border: #C73E52;
+      --submit-btn: #8F2333;
+      --submit-btn-hover: #721926;
+      --skipped-dot: #D1C08E;
+
+      /* 5 Pastel Highlighter Colors */
+      --hl-yellow: #FFF099;
+      --hl-pink: #FFD1DC;
+      --hl-mint: #C9F2D9;
+      --hl-blue: #CBE8FF;
+      --hl-lavender: #E4D4FF;
+
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 12px 32px rgba(15, 11, 2, 0.34);
+      --shadow-soft: 0 4px 14px rgba(42, 32, 8, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 15% 0%, #3E300C 0%, transparent 44%),
+        radial-gradient(circle at 88% 8%, #2F2409 0%, transparent 40%),
+        var(--umber-bg);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Shell — all modules aligned edge-to-edge */
+    .app-shell {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 16px 18px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* ===== HERO BANNER ===== */
+    .hero {
+      background: linear-gradient(135deg, var(--umber-hero-2) 0%, var(--umber-hero) 58%, #211906 100%);
+      border: 1px solid var(--umber-border);
+      border-radius: var(--radius-lg);
+      padding: 18px 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      color: var(--ink-light);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(232,188,52,0.08) 0%, transparent 42%, rgba(232,188,52,0.05) 100%);
+    }
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 260px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-badges-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--moga-ink);
+      background: linear-gradient(135deg, var(--moga-hover) 0%, var(--moga-bright) 100%);
+      border: 1px solid #F7DA7A;
+      padding: 4px 10px;
+      border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.22);
+    }
+    .brand-crest {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--moga-hover);
+      background: rgba(232, 188, 52, 0.14);
+      border: 1px solid rgba(232, 188, 52, 0.45);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .hero-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(19px, 2.2vw, 25px);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #FFF9E6;
+      line-height: 1.25;
+    }
+    .hero-meta {
+      font-size: 12.5px;
+      color: var(--ink-light-muted);
+      font-weight: 500;
+    }
+    .hero-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+    }
+
+    .timer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #171204;
+      border: 1px solid var(--moga-main);
+      color: #FFEFA8;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .timer-pill.warning {
+      background: #5C1520;
+      border-color: #D94A60;
+      color: #FFE4E8;
+      animation: pulseWarn 1.4s ease-in-out infinite;
+    }
+    @keyframes pulseWarn {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(217, 74, 96, 0.45); }
+      50% { box-shadow: 0 0 0 6px rgba(217, 74, 96, 0); }
+    }
+    .timer-toggle {
+      background: rgba(255, 244, 196, 0.14);
+      border: none;
+      color: inherit;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      transition: background 0.15s;
+    }
+    .timer-toggle:hover { background: rgba(255, 244, 196, 0.25); }
+
+    .hero-btn {
+      background: rgba(255, 248, 225, 0.08);
+      border: 1px solid var(--umber-border);
+      color: var(--ink-light);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .hero-btn:hover {
+      background: rgba(232, 188, 52, 0.22);
+      border-color: var(--moga-bright);
+    }
+    .hero-btn.active {
+      background: rgba(232, 188, 52, 0.24);
+      border-color: var(--moga-bright);
+      color: #FFF0B3;
+    }
+
+    /* ===== CONTROL BAR ===== */
+    .control-bar {
+      background: var(--umber-bar);
+      border: 1px solid var(--umber-border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-soft);
+    }
+    .switch-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pill-switch {
+      display: inline-flex;
+      background: #161104;
+      border: 1px solid var(--umber-border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .pill-switch button {
+      background: transparent;
+      border: none;
+      color: var(--ink-light-muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .pill-switch button.active {
+      background: linear-gradient(135deg, var(--moga-hover) 0%, var(--moga-bright) 100%);
+      color: var(--moga-ink);
+      font-weight: 800;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+    }
+    .pill-switch button:hover:not(.active) { color: var(--ink-light); }
+
+    .bilingual-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--umber-border);
+      background: #161104;
+      color: var(--ink-light-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+    .bilingual-toggle-btn:hover {
+      color: var(--ink-light);
+      border-color: var(--moga-main);
+    }
+    .bilingual-toggle-btn.active {
+      background: linear-gradient(135deg, var(--moga-hover) 0%, var(--moga-bright) 100%);
+      border-color: #F9E086;
+      color: var(--moga-ink);
+      box-shadow: 0 0 0 2px rgba(232, 188, 52, 0.25);
+    }
+
+    .student-inputs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .student-inputs input {
+      background: #181305;
+      border: 1px solid var(--umber-border);
+      color: var(--ink-light);
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .student-inputs input::placeholder { color: #B4A26F; }
+    .student-inputs input:focus { border-color: var(--moga-bright); }
+    .student-inputs input:disabled { opacity: 0.65; cursor: not-allowed; }
+    #stuName { width: 175px; }
+    #stuClass { width: 82px; }
+    #stuId { width: 112px; }
+
+    .action-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--moga-hover) 0%, var(--moga-bright) 100%);
+      color: var(--moga-ink);
+      border-color: var(--moga-deep);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: linear-gradient(135deg, #F6D568 0%, var(--moga-hover) 100%);
+    }
+
+    .btn-good {
+      background: var(--good);
+      color: #FFF;
+      border-color: var(--good-border);
+    }
+    .btn-good:hover:not(:disabled) { background: #185835; }
+
+    .btn-burgundy {
+      background: var(--submit-btn);
+      color: #FFF6F7;
+      border-color: #AD3345;
+    }
+    .btn-burgundy:hover:not(:disabled) { background: var(--submit-btn-hover); }
+
+    .btn-cream {
+      background: var(--cream-card);
+      color: var(--ink);
+      border-color: var(--tan-strong);
+    }
+    .btn-cream:hover:not(:disabled) { background: var(--cream-soft); }
+
+    .btn-ghost-dark {
+      background: transparent;
+      color: var(--ink-light);
+      border-color: var(--umber-border);
+    }
+    .btn-ghost-dark:hover:not(:disabled) {
+      background: rgba(232, 188, 52, 0.14);
+      border-color: var(--moga-bright);
+    }
+
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+
+    /* ===== ALWAYS-VISIBLE QUESTION STATUS BAR (50 QUESTIONS = 25×2) ===== */
+    .status-bar {
+      background: var(--cream-card);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .status-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .sec-tab {
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      color: var(--ink-muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .sec-tab:hover { background: var(--cream-soft); color: var(--ink); }
+    .sec-tab.active {
+      background: var(--moga-bright);
+      color: var(--moga-ink);
+      border-color: var(--moga-deep);
+      font-weight: 800;
+    }
+    .legend-strip {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      flex-wrap: wrap;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 5px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .dot.skipped { background: var(--skipped-dot); }
+    .dot.answered { background: var(--moga-main); }
+    .dot.correct { background: var(--good); }
+    .dot.wrong { background: var(--bad); }
+
+    .pills-grid {
+      display: grid;
+      grid-template-columns: repeat(25, minmax(0, 1fr));
+      gap: 5px;
+    }
+    .q-pill {
+      height: 30px;
+      border-radius: 7px;
+      border: 1px solid var(--tan-strong);
+      background: var(--cream-panel);
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-variant-numeric: tabular-nums;
+      transition: transform 0.1s, background 0.15s, border-color 0.15s;
+    }
+    .q-pill:hover { transform: translateY(-1px); border-color: var(--moga-main); color: var(--ink); }
+    .q-pill.answered { background: var(--moga-bright); color: var(--moga-ink); border-color: var(--moga-deep); font-weight: 800; }
+    .q-pill.correct { background: var(--good-bg); color: var(--good); border-color: var(--good-border); }
+    .q-pill.wrong { background: var(--bad-bg); color: var(--bad); border-color: var(--bad-border); }
+    .q-pill.current {
+      box-shadow: 0 0 0 2.5px var(--umber-hero);
+      position: relative;
+      z-index: 2;
+      font-weight: 800;
+    }
+    .q-pill.dimmed { opacity: 0.3; }
+
+    .review-banner {
+      background: var(--bad-bg);
+      border: 1px solid var(--bad-border);
+      color: var(--bad);
+      border-radius: var(--radius-md);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* ===== FOCUS VIEW WORKSPACE — ALIGNED EDGE-TO-EDGE WITH QUESTION MODULE ===== */
+    .workspace.single {
+      display: grid;
+      width: 100%;
+      grid-template-columns: minmax(0, 1fr) 54px;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .workspace.single #questionPane {
+      grid-column: 1;
+      grid-row: 1;
+      width: 100%;
+      min-width: 0;
+    }
+    .workspace.single .hl-toolbar-wrap {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .pane-card {
+      background: var(--cream-card);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Vertical Highlighter & Vocab Pill Bar */
+    .hl-toolbar-wrap {
+      position: sticky;
+      top: 14px;
+      z-index: 15;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .hl-pill-bar {
+      background: var(--umber-bar);
+      border: 1px solid var(--umber-border);
+      border-radius: 999px;
+      padding: 9px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      box-shadow: var(--shadow-card);
+    }
+    .hl-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid transparent;
+      background: rgba(255, 248, 225, 0.08);
+      color: var(--ink-light);
+      font-weight: 800;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: all 0.15s;
+    }
+    .hl-btn:hover { background: rgba(232, 188, 52, 0.2); }
+    .hl-btn.active {
+      background: var(--moga-bright);
+      color: var(--moga-ink);
+      border-color: #F7DA7A;
+    }
+    .swatch {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+      transition: transform 0.12s, border-color 0.12s;
+    }
+    .swatch:hover { transform: scale(1.12); }
+    .swatch.active {
+      border-color: #FFF;
+      box-shadow: 0 0 0 2px var(--moga-bright);
+      transform: scale(1.1);
+    }
+    .hl-divider {
+      width: 22px;
+      height: 1px;
+      background: var(--umber-border);
+      margin: 2px 0;
+    }
+    .vocab-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background: var(--submit-btn);
+      color: #FFF;
+      font-size: 9.5px;
+      font-weight: 800;
+      min-width: 17px;
+      height: 17px;
+      padding: 0 4px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--umber-bar);
+    }
+
+    /* Highlighted spans */
+    mark.user-hl { color: inherit; padding: 0 2px; border-radius: 3px; cursor: pointer; }
+    mark.user-hl[data-color="yellow"] { background: var(--hl-yellow); }
+    mark.user-hl[data-color="pink"] { background: var(--hl-pink); }
+    mark.user-hl[data-color="mint"] { background: var(--hl-mint); }
+    mark.user-hl[data-color="blue"] { background: var(--hl-blue); }
+    mark.user-hl[data-color="lavender"] { background: var(--hl-lavender); }
+    body.eraser-on mark.user-hl:hover { outline: 2px dashed var(--bad); opacity: 0.75; }
+
+    /* ===== QUESTION PANE ===== */
+    .question-pane {
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 410px;
+    }
+    .q-rubric-strip {
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      border-left: 4px solid var(--moga-main);
+      border-radius: var(--radius-sm);
+      padding: 8px 13px;
+      font-size: 12.5px;
+      font-style: italic;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .q-rubric-strip strong { color: var(--ink); font-style: normal; }
+
+    .q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--tan-border);
+    }
+    .q-meta-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .q-badge {
+      background: linear-gradient(135deg, var(--moga-hover) 0%, var(--moga-bright) 100%);
+      color: var(--moga-ink);
+      border: 1px solid var(--moga-deep);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .q-sec-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .q-meta-right { display: flex; align-items: center; gap: 8px; }
+
+    .q-vi-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-strong);
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .q-vi-btn:hover { border-color: var(--moga-main); color: var(--ink); background: var(--moga-soft); }
+    .q-vi-btn.active {
+      background: var(--moga-bright);
+      border-color: var(--moga-deep);
+      color: var(--moga-ink);
+    }
+
+    .q-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    u.target-word {
+      text-decoration: underline;
+      text-decoration-color: var(--moga-deep);
+      text-decoration-thickness: 2.5px;
+      text-underline-offset: 4px;
+      background: rgba(232, 188, 52, 0.24);
+      padding: 1px 4px;
+      border-radius: 4px;
+      font-weight: 700;
+      color: #1F1602;
+    }
+
+    /* Bilingual Translation Card (HIDDEN by default) */
+    .bi-card {
+      background: var(--moga-soft);
+      border: 1px solid var(--tan-strong);
+      border-left: 4px solid var(--moga-main);
+      border-radius: var(--radius-md);
+      padding: 11px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+      color: #352704;
+      animation: fadeSlide 0.18s ease;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .bi-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--moga-deep);
+    }
+    .bi-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: #2B2004;
+    }
+    .bi-stem u {
+      text-decoration-color: var(--moga-deep);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+      font-weight: 700;
+    }
+    .bi-opts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px 14px;
+      font-size: 12.8px;
+      padding-top: 6px;
+      border-top: 1px dashed var(--tan-strong);
+      color: #4D3B0E;
+    }
+    .bi-opt-item strong { color: var(--moga-ink); margin-right: 4px; }
+
+    /* Options */
+    .options-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .options-list.two-col {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--cream-panel);
+      border: 1.5px solid var(--tan-strong);
+      border-radius: var(--radius-md);
+      padding: 12px 15px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.45;
+      transition: all 0.14s ease;
+    }
+    .opt-btn:hover:not(:disabled) {
+      background: var(--moga-soft);
+      border-color: var(--moga-main);
+    }
+    .opt-btn:disabled { cursor: default; }
+
+    .opt-key {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--cream-card);
+      border: 1.5px solid var(--tan-strong);
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .opt-content { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .opt-vi-sub { font-size: 12px; color: var(--ink-muted); font-style: italic; }
+
+    .opt-btn.selected {
+      background: var(--moga-soft-2);
+      border-color: var(--moga-deep);
+      box-shadow: inset 0 0 0 1px var(--moga-deep);
+      font-weight: 600;
+    }
+    .opt-btn.selected .opt-key {
+      background: var(--moga-bright);
+      border-color: var(--moga-deep);
+      color: var(--moga-ink);
+    }
+    .opt-btn.correct {
+      background: var(--good-bg);
+      border-color: var(--good-border);
+      color: #144A2D;
+      font-weight: 600;
+    }
+    .opt-btn.correct .opt-key { background: var(--good); border-color: var(--good); color: #FFF; }
+    .opt-btn.wrong {
+      background: var(--bad-bg);
+      border-color: var(--bad-border);
+      color: #6B1422;
+      font-weight: 600;
+    }
+    .opt-btn.wrong .opt-key { background: var(--bad); border-color: var(--bad); color: #FFF; }
+
+    /* Arrangement helper kept per standard CSS rule */
+    .arr-letter { flex-shrink: 0; font-weight: 700; min-width: 18px; }
+
+    /* ===== EXPLANATION CARD ===== */
+    .exp-card {
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-strong);
+      border-left: 4px solid var(--good);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+    .exp-card.is-wrong { border-left-color: var(--bad); }
+    .exp-head { font-weight: 800; color: var(--good); display: flex; align-items: center; gap: 6px; }
+    .exp-card.is-wrong .exp-head { color: var(--bad); }
+    .exp-text { color: var(--ink); }
+
+    .trap-box {
+      background: var(--bad-bg);
+      border: 1px solid rgba(199, 62, 82, 0.35);
+      border-radius: var(--radius-sm);
+      padding: 8px 11px;
+      color: #7D1B2A;
+      font-size: 12.6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+    .trap-badge {
+      background: var(--bad);
+      color: #FFF;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .note-block-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 5px;
+    }
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+    .note-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 4px 8px 4px 10px;
+      border-radius: 999px;
+      line-height: 1.3;
+    }
+    .note-chip.colloc { background: var(--moga-soft); border: 1px solid var(--tan-strong); color: #382B06; }
+    .note-chip.vocab { background: #FFFDF7; border: 1px solid var(--tan-border); color: var(--ink); }
+    .chip-save-btn {
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      border: none;
+      background: var(--moga-main);
+      color: var(--moga-ink);
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.12s, transform 0.12s;
+    }
+    .chip-save-btn:hover { background: var(--moga-hover); transform: scale(1.1); }
+    .chip-save-btn.saved { background: var(--good); color: #FFF; }
+
+    /* Bottom Navigation Bar — flush right inside question column area */
+    .bottom-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--umber-bar);
+      border: 1px solid var(--umber-border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      margin-top: 2px;
+    }
+    .bottom-nav-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    /* ===== FULL PAPER VIEW + WATERMARK ===== */
+    .paper-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 280px 54px;
+      gap: 14px;
+      align-items: start;
+    }
+    .paper-sheet {
+      background: #FFFDF7;
+      border: 1px solid var(--tan-strong);
+      border-radius: var(--radius-lg);
+      padding: 30px 34px;
+      box-shadow: var(--shadow-card);
+      color: var(--ink);
+      position: relative;
+      overflow: hidden;
+    }
+    .paper-watermark {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      user-select: none;
+      overflow: hidden;
+      z-index: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+      opacity: 0.042;
+    }
+    .paper-watermark span {
+      font-family: 'Lora', serif;
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #6B5005;
+      transform: rotate(-22deg);
+      white-space: nowrap;
+      margin: 56px 0;
+    }
+    .paper-content-inner { position: relative; z-index: 1; }
+
+    .paper-header {
+      border-bottom: 3px double var(--ink);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    .paper-header-top {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 12px;
+      text-align: center;
+      font-family: 'Lora', Georgia, serif;
+      margin-bottom: 12px;
+    }
+    .paper-header-top strong {
+      display: block;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .paper-header-top span { font-size: 12px; color: var(--ink-muted); }
+    .paper-code-badge {
+      display: inline-block;
+      border: 1.5px solid var(--moga-deep);
+      background: var(--moga-soft);
+      color: var(--moga-ink);
+      padding: 2px 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      margin-top: 4px;
+      border-radius: 4px;
+    }
+    .paper-student-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13px;
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+    }
+    .paper-rubric {
+      background: var(--moga-soft);
+      border: 1px solid var(--tan-strong);
+      border-left: 4px solid var(--moga-main);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+    .paper-section { margin-bottom: 24px; scroll-margin-top: 16px; }
+    .paper-sec-head {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--moga-ink);
+      background: var(--cream-soft);
+      border-left: 4px solid var(--moga-main);
+      padding: 6px 12px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .paper-q {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      border-bottom: 1px dashed var(--tan-border);
+      margin-bottom: 8px;
+      scroll-margin-top: 16px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .paper-q.active-q {
+      background: #FCF4DA;
+      border-color: var(--tan-strong);
+    }
+    .paper-q-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .paper-q-stem { font-size: 15px; line-height: 1.58; flex: 1; }
+    .paper-q-stem strong.qnum { color: var(--moga-deep); }
+    .paper-opts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 10px;
+    }
+    .paper-opts.one-col { grid-template-columns: 1fr; }
+    .paper-opt {
+      text-align: left;
+      background: #FFFDF9;
+      border: 1px solid var(--tan-border);
+      border-radius: 7px;
+      padding: 7px 10px;
+      font-size: 13.5px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      color: var(--ink);
+      transition: all 0.12s;
+    }
+    .paper-opt:hover:not(:disabled) { background: var(--moga-soft); border-color: var(--moga-main); }
+    .paper-opt.selected { background: var(--moga-soft-2); border-color: var(--moga-deep); font-weight: 700; color: var(--moga-ink); }
+    .paper-opt.correct { background: var(--good-bg); border-color: var(--good-border); color: #144A2D; font-weight: 600; }
+    .paper-opt.wrong { background: var(--bad-bg); border-color: var(--bad-border); color: #6B1422; font-weight: 600; }
+    .paper-end {
+      text-align: center;
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--tan-border);
+    }
+
+    /* Sticky OMR Bubble Answer Sheet (1–50) */
+    .omr-panel {
+      position: sticky;
+      top: 14px;
+      background: var(--cream-card);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .omr-header {
+      background: var(--umber-hero);
+      color: var(--ink-light);
+      padding: 11px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--moga-main);
+    }
+    .omr-count-badge {
+      background: var(--moga-bright);
+      color: var(--moga-ink);
+      font-weight: 800;
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .omr-body {
+      padding: 8px 10px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .omr-row {
+      display: grid;
+      grid-template-columns: 32px repeat(4, 1fr);
+      align-items: center;
+      gap: 4px;
+      padding: 3px 5px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .omr-row:hover { background: var(--cream-soft); }
+    .omr-row.active-q { background: var(--moga-soft); }
+    .omr-num { font-size: 11.5px; font-weight: 700; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+    .omr-bubble {
+      width: 24px;
+      height: 24px;
+      margin: 0 auto;
+      border-radius: 50%;
+      border: 1.5px solid var(--tan-strong);
+      background: #FFFDF8;
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.12s;
+    }
+    .omr-bubble:hover:not(:disabled) { border-color: var(--moga-main); }
+    .omr-bubble.selected { background: var(--moga-bright); border-color: var(--moga-deep); color: var(--moga-ink); font-weight: 800; }
+    .omr-bubble.correct { background: var(--good); border-color: var(--good); color: #FFF; }
+    .omr-bubble.wrong { background: var(--bad); border-color: var(--bad); color: #FFF; }
+    .omr-footer { border-top: 1px solid var(--tan-border); background: var(--cream-panel); padding: 10px; }
+    .omr-footer .btn { width: 100%; justify-content: center; padding: 9px 12px; font-size: 13px; }
+
+    /* ===== RESULTS DASHBOARD ===== */
+    .results-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .result-card {
+      background: var(--cream-card);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-card);
+    }
+    .result-title { font-family: 'Lora', Georgia, serif; font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .result-sub { font-size: 13px; color: var(--ink-muted); margin-bottom: 16px; }
+    .donut-wrap { display: flex; align-items: center; gap: 22px; margin-bottom: 18px; flex-wrap: wrap; }
+    .donut-svg-box { position: relative; width: 132px; height: 132px; flex-shrink: 0; }
+    .donut-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .donut-score { font-size: 24px; font-weight: 800; color: var(--ink); line-height: 1.1; }
+    .donut-outof { font-size: 11px; font-weight: 700; color: var(--ink-muted); }
+    .stat-list { display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; font-weight: 600; }
+    .stat-row { display: flex; align-items: center; gap: 8px; }
+    .result-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .breakdown-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    .breakdown-table th, .breakdown-table td { padding: 10px 8px; text-align: center; border-bottom: 1px solid var(--tan-border); }
+    .breakdown-table th:first-child, .breakdown-table td:first-child { text-align: left; font-weight: 600; }
+    .breakdown-table th { background: var(--cream-panel); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); }
+
+    /* ===== FLOATING SELECTION TOOLTIP ===== */
+    #selectionTooltip {
+      position: fixed;
+      z-index: 1200;
+      background: var(--umber-hero);
+      border: 1px solid var(--umber-border);
+      border-radius: 999px;
+      padding: 5px 8px;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+      transform: translate(-50%, -100%);
+    }
+    #selectionTooltip.show { display: inline-flex; }
+    .sel-dot { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.45); cursor: pointer; }
+    .sel-save-btn {
+      background: var(--moga-bright);
+      color: var(--moga-ink);
+      border: none;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* ===== MODALS ===== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(16, 12, 3, 0.74);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1500;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--cream-card);
+      border: 1px solid var(--tan-strong);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 720px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 22px 52px rgba(0, 0, 0, 0.48);
+      overflow: hidden;
+    }
+    .modal-card.small { max-width: 440px; }
+    .modal-header {
+      background: var(--umber-hero);
+      color: var(--ink-light);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--moga-main);
+    }
+    .modal-title { font-family: 'Lora', Georgia, serif; font-size: 17px; font-weight: 700; }
+    .modal-close { background: transparent; border: none; color: var(--ink-light); font-size: 20px; cursor: pointer; line-height: 1; padding: 2px 6px; }
+    .modal-body { padding: 16px 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; }
+    .modal-footer {
+      background: var(--cream-panel);
+      border-top: 1px solid var(--tan-border);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .vocab-form {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 8px;
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      padding: 12px;
+      border-radius: var(--radius-md);
+    }
+    .vocab-form input, .vocab-form select {
+      background: #FFFDF8;
+      border: 1px solid var(--tan-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .vocab-form .full { grid-column: 1 / -1; display: flex; gap: 8px; }
+    .vocab-form .full input { flex: 1; }
+    .vocab-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .vocab-filter-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .vocab-audio-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      border-radius: 999px;
+      padding: 4px 6px;
+    }
+    .mini-switch {
+      display: inline-flex;
+      background: var(--cream-soft);
+      border: 1px solid var(--tan-strong);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .mini-switch button {
+      background: transparent;
+      border: none;
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .mini-switch button.active { background: var(--moga-bright); color: var(--moga-ink); }
+    .v-read-all-btn {
+      background: var(--moga-bright);
+      color: var(--moga-ink);
+      border: 1px solid var(--moga-deep);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 11.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .v-read-all-btn.playing { background: var(--submit-btn); border-color: #AD3345; color: #FFF; }
+    .v-read-all-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .vocab-list { display: flex; flex-direction: column; gap: 8px; }
+    .vocab-item {
+      background: #FFFDF8;
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .vocab-item.speaking {
+      background: var(--moga-soft);
+      border-color: var(--moga-deep);
+      box-shadow: 0 0 0 2px rgba(232, 188, 52, 0.28);
+    }
+    .vocab-speak-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid var(--tan-strong);
+      background: var(--cream-panel);
+      color: var(--ink);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .vocab-speak-btn:hover { background: var(--moga-bright); border-color: var(--moga-deep); }
+    .vocab-speak-btn.speaking { background: var(--moga-bright); border-color: var(--moga-deep); animation: speakPulse 1.15s ease-in-out infinite; }
+    @keyframes speakPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(212, 160, 23, 0.45); }
+      50% { box-shadow: 0 0 0 5px rgba(212, 160, 23, 0); }
+    }
+    .vocab-item-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .vocab-word { font-weight: 700; font-size: 14px; color: var(--ink); }
+    .vocab-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--moga-soft);
+      color: #4A3808;
+      border: 1px solid var(--tan-strong);
+    }
+    .vocab-context { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 12.5px; color: var(--ink-muted); }
+    .vocab-meaning-input {
+      width: 100%;
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-size: 12.5px;
+      color: var(--ink);
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--umber-hero);
+      color: #FFF9E6;
+      border: 1px solid var(--moga-bright);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.44);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 2000;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Brand Copyright Footer */
+    .app-footer {
+      background: rgba(36, 27, 6, 0.72);
+      border: 1px solid var(--umber-border);
+      border-radius: var(--radius-md);
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-light-muted);
+      padding: 11px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .app-footer .copyright-line {
+      color: var(--moga-hover);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    /* Print Area */
+    #printArea { display: none; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1060px) {
+      .pills-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+      .paper-layout { grid-template-columns: minmax(0, 1fr); }
+      .omr-panel { position: static; max-height: none; }
+      .omr-body { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+      .results-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 900px) {
+      .workspace.single { grid-template-columns: 1fr !important; }
+      .workspace.single #questionPane,
+      .workspace.single .hl-toolbar-wrap {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+      .hl-toolbar-wrap { position: static; order: -1; }
+      .hl-pill-bar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 6px 12px;
+      }
+      .hl-divider { width: 1px; height: 20px; }
+      .options-list.two-col,
+      .bi-opts-grid,
+      .paper-opts { grid-template-columns: 1fr; }
+      .paper-sheet { padding: 20px 18px; }
+      .question-pane { padding: 18px 18px; }
+      .omr-body { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .pills-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .hero { padding: 14px 16px; }
+      .student-inputs input { width: 100% !important; }
+      .paper-header-top { grid-template-columns: 1fr; }
+      .omr-body { grid-template-columns: 1fr; }
+      .vocab-audio-bar { width: 100%; justify-content: space-between; border-radius: var(--radius-sm); }
+      .q-stem { font-size: 16.5px; }
+    }
+
+    /* ===== A4 PRINTABLE PDF STYLES + COPYRIGHT WATERMARK ===== */
+    @media print {
+      @page { size: A4 portrait; margin: 14mm 12mm; }
+      body { background: #FFF !important; color: #111 !important; }
+      .app-shell, .modal-backdrop, #selectionTooltip, #toast { display: none !important; }
+      #printArea {
+        display: block !important;
+        font-family: 'Lora', Georgia, serif;
+        color: #1A1A1A;
+        font-size: 10pt;
+        line-height: 1.45;
+        position: relative;
+      }
+      .pr-watermark {
+        position: fixed;
+        top: 42%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-30deg);
+        font-family: 'Lora', serif;
+        font-size: 46pt;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: rgba(166, 123, 12, 0.08);
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pr-inner { position: relative; z-index: 1; }
+      .pr-header {
+        border-bottom: 2.5px solid #A67B0C;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .pr-header h1 { font-size: 13.5pt; margin: 2px 0; color: #2A2008; }
+      .pr-meta { font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #4A3B12; }
+      .pr-box {
+        border: 1px solid #CEB368;
+        padding: 8px 10px;
+        margin-bottom: 12px;
+        background: #FFF9E0;
+        font-family: 'Inter', sans-serif;
+        font-size: 9pt;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pr-key-grid {
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        gap: 4px;
+        margin-bottom: 14px;
+        font-family: 'Inter', sans-serif;
+        font-size: 8.5pt;
+      }
+      .pr-key-cell { border: 1px solid #CEB368; padding: 3px 4px; text-align: center; background: #FFFDF5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .pr-table { width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; font-size: 8.5pt; margin-bottom: 12px; }
+      .pr-table th, .pr-table td { border: 1px solid #CEB368; padding: 4px 6px; text-align: center; }
+      .pr-table th:first-child, .pr-table td:first-child { text-align: left; }
+      .pr-q { margin-bottom: 9px; page-break-inside: avoid; border-bottom: 0.5pt dotted #CCB67B; padding-bottom: 6px; }
+      .pr-exp {
+        font-family: 'Inter', sans-serif;
+        font-size: 8.3pt;
+        color: #222;
+        background: #FBF5E4;
+        border-left: 3px solid #1F6E43;
+        padding: 4px 8px;
+        margin-top: 3px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pr-vocab-summary { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; font-family: 'Inter', sans-serif; font-size: 8.5pt; }
+      .pr-vocab-pill {
+        border: 1px solid #CEB368;
+        background: #FFF4C4;
+        color: #2A2008;
+        padding: 3px 9px;
+        border-radius: 999px;
+        font-weight: 700;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pr-vocab-table { width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; font-size: 9pt; margin-top: 6px; }
+      .pr-vocab-table thead { display: table-header-group; }
+      .pr-vocab-table tr { page-break-inside: avoid; break-inside: avoid; }
+      .pr-vocab-table th {
+        background: #2B2108;
+        color: #FFF4C4;
+        border: 1px solid #2B2108;
+        padding: 7px 8px;
+        text-align: left;
+        font-size: 8.5pt;
+        text-transform: uppercase;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pr-vocab-table td { border: 1px solid #CEB368; padding: 7px 8px; vertical-align: top; color: #2A2008; }
+      .pr-vocab-table tbody tr:nth-child(even) td { background: #FBF5E4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .pr-vocab-word { font-family: 'Lora', Georgia, serif; font-weight: 700; font-size: 10pt; color: #1F1703; }
+      .pr-vocab-ctx { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 8.2pt; color: #5E4B18; margin-top: 2px; }
+      .pr-vocab-cat {
+        display: inline-block;
+        border: 1px solid #CEB368;
+        background: #FFF4C4;
+        color: #2B2108;
+        font-size: 7.8pt;
+        font-weight: 700;
+        padding: 1px 6px;
+        border-radius: 999px;
+        white-space: nowrap;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pr-vocab-blank { display: block; border-bottom: 1px dotted #A67B0C; height: 15px; }
+      .pr-footer {
+        margin-top: 14px;
+        padding-top: 8px;
+        border-top: 1px solid #CEB368;
+        font-family: 'Inter', sans-serif;
+        font-size: 8pt;
+        color: #6E5B2A;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Hero Banner -->
+    <header class="hero">
+      <div class="hero-left">
+        <div class="hero-badges-row">
+          <span class="hero-badge">THPT QUỐC GIA · CODE 003</span>
+          <span id="heroBrandBadge" class="brand-crest">© 2026 MS. UYEN English</span>
+        </div>
+        <h1 class="hero-title">BÀI TẬP TỪ TRÁI NGHĨA (ANTONYMS) — OPPOSITE IN MEANING</h1>
+        <div class="hero-meta">Luyện thi THPT Quốc gia Tiếng Anh · Mã đề 003 · 50 Questions · Multiple Choice · Time: 50 min</div>
+      </div>
+      <div class="hero-controls">
+        <div id="timerPill" class="timer-pill hidden" title="Countdown timer (Test Mode)">
+          <span id="timerDisplay">50:00</span>
+          <button id="timerToggleBtn" class="timer-toggle" type="button" title="Pause/Resume timer">❚❚</button>
+        </div>
+        <button id="soundToggleBtn" class="hero-btn active" type="button" title="Toggle sound effects">Sound ON</button>
+        <button id="answerKeyPdfBtn" class="hero-btn" type="button" title="Print Answer Key PDF">Answer Key PDF</button>
+        <button id="fullscreenBtn" class="hero-btn" type="button" title="Toggle Full Screen">Full Screen</button>
+      </div>
+    </header>
+
+    <!-- Control Bar -->
+    <div class="control-bar">
+      <div class="switch-group">
+        <div class="pill-switch" role="group" aria-label="Exam mode switch">
+          <button id="modeTestBtn" type="button">Test Mode</button>
+          <button id="modePracticeBtn" class="active" type="button">Practice Mode</button>
+        </div>
+        <div class="pill-switch" role="group" aria-label="View switch">
+          <button id="viewFocusBtn" class="active" type="button">Focus View</button>
+          <button id="viewPaperBtn" type="button">Full Paper</button>
+        </div>
+        <button id="bilingualToggleBtn" class="bilingual-toggle-btn" type="button" title="Toggle bilingual Vietnamese translation (T) — Default: HIDE">
+          🌐 Bilingual: HIDE
+        </button>
+      </div>
+
+      <div id="studentInputs" class="student-inputs hidden">
+        <input id="stuName" type="text" placeholder="Full name (optional)" autocomplete="name" />
+        <input id="stuClass" type="text" placeholder="Class" />
+        <input id="stuId" type="text" placeholder="Candidate ID" />
+      </div>
+
+      <div class="action-group">
+        <button id="submitTestBtn" class="btn btn-good hidden" type="button">Submit Test</button>
+        <button id="resultsSummaryBtn" class="btn btn-primary hidden" type="button">Results Summary</button>
+        <button id="exportPdfBtn" class="btn btn-cream hidden" type="button">Export PDF</button>
+        <button id="reviewWrongBtn" class="btn btn-burgundy hidden" type="button">Review Wrong (0)</button>
+        <button id="resetAllBtn" class="btn btn-burgundy" type="button">Reset All</button>
+      </div>
+    </div>
+
+    <!-- Always-Visible Question Status Bar (50 Questions) -->
+    <section class="status-bar" aria-label="Question navigator">
+      <div class="status-top">
+        <div id="sectionTabs" class="section-tabs"></div>
+        <div id="legendStrip" class="legend-strip"></div>
+      </div>
+      <div id="pillsGrid" class="pills-grid"></div>
+    </section>
+
+    <!-- Wrong Review Banner -->
+    <div id="reviewBanner" class="review-banner hidden">
+      <span id="reviewBannerText">Wrong Review: 0 / 0</span>
+      <button id="exitReviewBtn" class="btn btn-cream btn-sm" type="button">Exit Review</button>
+    </div>
+
+    <!-- Results Dashboard (shown after Test Mode submit) -->
+    <section id="resultsView" class="results-grid hidden" aria-label="Results Dashboard">
+      <div class="result-card">
+        <div id="resultCardTitle" class="result-title">Results · Antonyms · Code 003</div>
+        <div id="resultMetaText" class="result-sub">Time spent: 00:00 / 50:00</div>
+        <div class="donut-wrap">
+          <div class="donut-svg-box">
+            <svg width="132" height="132" viewBox="0 0 132 132" aria-label="Score ring">
+              <circle cx="66" cy="66" r="54" fill="none" stroke="#F3E9CB" stroke-width="14"></circle>
+              <circle id="donutArc" cx="66" cy="66" r="54" fill="none" stroke="#1F6E43" stroke-width="14"
+                stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"
+                transform="rotate(-90 66 66)"></circle>
+            </svg>
+            <div class="donut-center">
+              <span id="donutScore" class="donut-score">0.00</span>
+              <span class="donut-outof">/ 10.00</span>
+            </div>
+          </div>
+          <div id="resultStatsList" class="stat-list"></div>
+        </div>
+        <div class="result-actions">
+          <button id="resReviewWrongBtn" class="btn btn-burgundy" type="button">Review Wrong (0)</button>
+          <button id="resReviewAllBtn" class="btn btn-primary" type="button">Review All Explanations</button>
+          <button id="resExportPdfBtn" class="btn btn-cream" type="button">Export Submission PDF</button>
+          <button id="resResetBtn" class="btn btn-burgundy" type="button">Reset All</button>
+        </div>
+      </div>
+
+      <div class="result-card">
+        <div class="result-title" style="font-size:17px;">Breakdown by Part</div>
+        <div class="result-sub">Accuracy across all 50 questions (Part 1–5) · Code 003</div>
+        <table class="breakdown-table">
+          <thead>
+            <tr>
+              <th>Part</th>
+              <th>Qs</th>
+              <th>Correct</th>
+              <th>Wrong</th>
+              <th>Skipped</th>
+              <th>Accuracy</th>
+            </tr>
+          </thead>
+          <tbody id="breakdownBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Focus View (Aligned full-width single-question workspace matching all 50 questions) -->
+    <main id="focusView" class="workspace single">
+      <section id="questionPane" class="pane-card question-pane" aria-label="Question card"></section>
+      <div class="hl-toolbar-wrap">
+        <div class="hl-pill-bar" id="focusHlBar" aria-label="Highlighter and vocabulary tools"></div>
+      </div>
+    </main>
+
+    <!-- Full Paper View -->
+    <main id="paperView" class="paper-layout hidden">
+      <article id="paperSheet" class="paper-sheet" aria-label="Full exam paper"></article>
+      <aside class="omr-panel" aria-label="OMR Bubble Answer Sheet">
+        <div class="omr-header">
+          <span>Answer Sheet (1–50)</span>
+          <span id="omrCount" class="omr-count-badge">0/50</span>
+        </div>
+        <div id="omrBody" class="omr-body"></div>
+        <div id="omrFooter" class="omr-footer hidden">
+          <button id="submitOmrBtn" class="btn btn-good" type="button">Submit Test</button>
+        </div>
+      </aside>
+      <div class="hl-toolbar-wrap">
+        <div class="hl-pill-bar" id="paperHlBar" aria-label="Highlighter and vocabulary tools"></div>
+      </div>
+    </main>
+
+    <!-- Bottom Navigation Bar (Focus View) — aligned edge-to-edge with app shell & question module -->
+    <nav id="bottomNav" class="bottom-nav" aria-label="Question navigation">
+      <div class="bottom-nav-group">
+        <button id="prevBtn" class="btn btn-ghost-dark" type="button">← Previous</button>
+        <button id="showAnsBtn" class="btn btn-primary" type="button">Show Answer (Space)</button>
+        <button id="nextBtn" class="btn btn-ghost-dark" type="button">Next →</button>
+      </div>
+      <div class="bottom-nav-group">
+        <button id="submitBottomBtn" class="btn btn-good hidden" type="button">Submit Test</button>
+        <button id="openVocabBtn" class="btn btn-cream" type="button">Vocab Notebook (V)</button>
+      </div>
+    </nav>
+
+    <footer id="appFooter" class="app-footer">
+      <span class="copyright-line">© 2026 MS. UYEN English · All Rights Reserved · Không sao chép và phân phối thương mại trái phép.</span>
+      <span>Bài tập Từ trái nghĩa — Luyện thi THPT Quốc gia Tiếng Anh (Mã đề 003 · 50 câu) · ← → Navigate · A–D Answer · Space Show Answer · T Bilingual · H Highlight · V Vocab</span>
+    </footer>
+  </div>
+
+  <!-- Non-intrusive Selection Tooltip -->
+  <div id="selectionTooltip" role="toolbar" aria-label="Quick highlight or save">
+    <span class="sel-dot" style="background:var(--hl-yellow);" data-hl="yellow" title="Highlight yellow"></span>
+    <span class="sel-dot" style="background:var(--hl-pink);" data-hl="pink" title="Highlight pink"></span>
+    <span class="sel-dot" style="background:var(--hl-mint);" data-hl="mint" title="Highlight mint"></span>
+    <span class="sel-dot" style="background:var(--hl-blue);" data-hl="blue" title="Highlight sky blue"></span>
+    <span class="sel-dot" style="background:var(--hl-lavender);" data-hl="lavender" title="Highlight lavender"></span>
+    <button id="selSaveBtn" class="sel-save-btn" type="button">Save</button>
+  </div>
+
+  <!-- Vocab Notebook Modal -->
+  <div id="vocabModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="vocabModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div id="vocabModalTitle" class="modal-title">Vocabulary Notebook</div>
+        <button class="modal-close" type="button" data-close="vocabModal">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="vocabAddForm" class="vocab-form">
+          <input id="vWordInput" type="text" placeholder="English word or phrase *" required />
+          <select id="vCatInput">
+            <option value="Word">Word</option>
+            <option value="Collocation">Collocation</option>
+            <option value="Structure">Structure</option>
+            <option value="Phrasal Verb">Phrasal Verb</option>
+          </select>
+          <div class="full">
+            <input id="vMeaningInput" type="text" placeholder="Vietnamese meaning / example note..." />
+            <button class="btn btn-primary" type="submit">+ Save</button>
+          </div>
+        </form>
+        <div class="vocab-toolbar">
+          <div id="vocabFilterTabs" class="vocab-filter-tabs"></div>
+          <div class="vocab-audio-bar" aria-label="Pronunciation controls">
+            <div class="mini-switch" role="group" aria-label="Voice accent">
+              <button id="ttsUsBtn" class="active" type="button" data-tts-lang="en-US" title="American English voice">US</button>
+              <button id="ttsUkBtn" type="button" data-tts-lang="en-GB" title="British English voice">UK</button>
+            </div>
+            <div class="mini-switch" role="group" aria-label="Playback speed">
+              <button id="ttsNormalBtn" class="active" type="button" data-tts-rate="1" title="Normal speed (1.0x)">1.0×</button>
+              <button id="ttsSlowBtn" type="button" data-tts-rate="0.75" title="Slow speed (0.75x)">0.75×</button>
+            </div>
+            <button id="vReadAllBtn" class="v-read-all-btn" type="button" title="Read all visible words aloud">Read All</button>
+          </div>
+        </div>
+        <div id="vocabList" class="vocab-list"></div>
+      </div>
+      <div class="modal-footer">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button id="vCopyAllBtn" class="btn btn-cream" type="button">Copy All</button>
+          <button id="vExportTxtBtn" class="btn btn-cream" type="button">Export TXT</button>
+          <button id="vExportCsvBtn" class="btn btn-cream" type="button">Export CSV</button>
+          <button id="vExportPdfBtn" class="btn btn-primary" type="button">Export PDF</button>
+        </div>
+        <button id="vClearAllBtn" class="btn btn-burgundy" type="button">Clear All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Confirm / Alert Modal -->
+  <div id="dialogModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+    <div class="modal-card small">
+      <div class="modal-header">
+        <div id="dialogTitle" class="modal-title">Notice</div>
+        <button class="modal-close" type="button" data-close="dialogModal">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="dialogMessage" style="font-size:14px;line-height:1.5;color:var(--ink);"></p>
+      </div>
+      <div class="modal-footer" style="justify-content:flex-end;">
+        <button id="dialogCancelBtn" class="btn btn-cream" type="button">Cancel</button>
+        <button id="dialogOkBtn" class="btn btn-primary" type="button">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="printArea"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* ===== BRAND COPYRIGHT CONFIG (edit 1 place to rebrand) ===== */
+      const BRAND = {
+        name: 'MS. UYEN English',
+        year: '2026',
+        copyright: '© 2026 MS. UYEN English · All Rights Reserved',
+        watermark: 'MS. UYEN ENGLISH · © 2026',
+        examTitle: 'BÀI TẬP TỪ TRÁI NGHĨA (ANTONYMS) — MÃ ĐỀ 003',
+        examSub: 'Luyện thi THPT Quốc gia Tiếng Anh · 50 Câu trắc nghiệm · 50 phút'
+      };
+
+      /* ===== UNIQUE STORAGE KEYS ===== */
+      const VOCAB_STORAGE_KEY = 'thptqg_antonyms_ma003_vocab_v1';
+      const SPLIT_STORAGE_KEY = 'thptqg_antonyms_ma003_split_ratio_v1';
+      const TTS_PREFS_KEY = 'thptqg_antonyms_ma003_tts_prefs_v1';
+
+      const EXAM_RUBRIC = 'Mark the letter A, B, C, or D on your answer sheet to indicate the word(s) <strong>OPPOSITE</strong> in meaning to the underlined word(s) in each of the following questions.';
+      const TOTAL_MINUTES = 50;
+      const TOTAL_SECONDS = TOTAL_MINUTES * 60;
+      const LETTERS = ['A', 'B', 'C', 'D'];
+      const HL_COLORS = [
+        { key: 'yellow', label: 'Yellow', hex: '#FFF099' },
+        { key: 'pink', label: 'Pink', hex: '#FFD1DC' },
+        { key: 'mint', label: 'Mint', hex: '#C9F2D9' },
+        { key: 'blue', label: 'Sky Blue', hex: '#CBE8FF' },
+        { key: 'lavender', label: 'Lavender', hex: '#E4D4FF' }
+      ];
+
+      const SECTIONS = [
+        { key: 'Part 1', label: 'Part 1 (1–10)', full: 'Part 1 · Questions 1–10', start: 1, end: 10 },
+        { key: 'Part 2', label: 'Part 2 (11–20)', full: 'Part 2 · Questions 11–20', start: 11, end: 20 },
+        { key: 'Part 3', label: 'Part 3 (21–30)', full: 'Part 3 · Questions 21–30', start: 21, end: 30 },
+        { key: 'Part 4', label: 'Part 4 (31–40)', full: 'Part 4 · Questions 31–40', start: 31, end: 40 },
+        { key: 'Part 5', label: 'Part 5 (41–50)', full: 'Part 5 · Questions 41–50', start: 41, end: 50 }
+      ];
+
+      const QUESTIONS = [
+  {
+    "id": 1,
+    "section": "Part 1",
+    "ans": 1,
+    "stem": "In spite of his being tortured, the captured soldier did not <u class=\"target-word\">reveal</u> the location of the camp.",
+    "viStem": "Mặc dù bị tra tấn, người lính bị bắt vẫn không <u>tiết lộ</u> vị trí của doanh trại.",
+    "opts": [
+      "divulge",
+      "conceal",
+      "digress",
+      "divert"
+    ],
+    "viOpts": [
+      "tiết lộ (để lộ bí mật)",
+      "che giấu, giấu kín",
+      "lạc đề, nói lan man",
+      "chuyển hướng, làm phân tâm"
+    ],
+    "exp": "reveal (v) = tiết lộ, để lộ thông tin >< conceal (v) = che giấu, giấu kín. Các từ còn lại: divulge (đồng nghĩa với reveal), digress (đi lạc đề), divert (chuyển hướng).",
+    "trap": "Đừng chọn nhầm divulge vì đây là từ đồng nghĩa (CLOSEST) với reveal.",
+    "colloc": [
+      [
+        "in spite of + V-ing/N",
+        "mặc dù"
+      ],
+      [
+        "reveal a secret/location",
+        "tiết lộ bí mật/vị trí"
+      ]
+    ],
+    "vocab": [
+      [
+        "torture (v)",
+        "tra tấn"
+      ],
+      [
+        "captured (adj)",
+        "bị bắt giữ"
+      ],
+      [
+        "reveal (v)",
+        "tiết lộ"
+      ],
+      [
+        "conceal (v)",
+        "che giấu"
+      ],
+      [
+        "divulge (v)",
+        "tiết lộ bí mật"
+      ],
+      [
+        "digress (v)",
+        "lạc đề"
+      ],
+      [
+        "divert (v)",
+        "chuyển hướng"
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "section": "Part 1",
+    "ans": 0,
+    "stem": "Fruit is customarily treated with sulfur <u class=\"target-word\">prior to</u> drying to reduce any colour change.",
+    "viStem": "Trái cây thường được xử lý bằng lưu huỳnh <u>trước khi</u> sấy khô để giảm sự biến đổi màu sắc.",
+    "opts": [
+      "subsequent to",
+      "proceeding",
+      "previous to",
+      "at the time of"
+    ],
+    "viOpts": [
+      "sau khi, xảy ra tiếp theo",
+      "tiến hành, tiếp tục",
+      "trước khi",
+      "vào đúng thời điểm"
+    ],
+    "exp": "prior to = trước khi >< subsequent to = sau khi, xảy ra sau. Lưu ý previous to là đồng nghĩa với prior to.",
+    "trap": "Đề hỏi trái nghĩa; tránh chọn nhầm previous to (đồng nghĩa) hoặc nhầm proceeding (tiến hành) với preceding (đứng trước).",
+    "colloc": [
+      [
+        "prior to + V-ing/N",
+        "trước khi"
+      ],
+      [
+        "subsequent to + V-ing/N",
+        "sau khi"
+      ]
+    ],
+    "vocab": [
+      [
+        "customarily (adv)",
+        "theo thông lệ, thường"
+      ],
+      [
+        "treat with (v)",
+        "xử lý bằng"
+      ],
+      [
+        "sulfur (n)",
+        "lưu huỳnh"
+      ],
+      [
+        "subsequent (adj)",
+        "xảy ra sau"
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "section": "Part 1",
+    "ans": 3,
+    "stem": "After five days on trial, the court found him <u class=\"target-word\">innocent</u> of the crime and he was released.",
+    "viStem": "Sau năm ngày xét xử, tòa án kết luận anh ta <u>vô tội</u> đối với tội danh đó và anh ta đã được trả tự do.",
+    "opts": [
+      "innovative",
+      "benevolent",
+      "naive",
+      "guilty"
+    ],
+    "viOpts": [
+      "có tính sáng tạo, đổi mới",
+      "nhân từ, tốt bụng",
+      "ngây thơ, khờ khạo",
+      "có tội"
+    ],
+    "exp": "innocent (of a crime) = vô tội >< guilty (of a crime) = có tội. Các từ khác: innovative (đổi mới), benevolent (nhân từ), naive (ngây thơ).",
+    "trap": "Chú ý naive cũng có nghĩa 'ngây thơ' gần nét nghĩa phụ của innocent, nhưng trong ngữ cảnh pháp lý 'innocent of the crime' phải trái nghĩa với guilty.",
+    "colloc": [
+      [
+        "be on trial",
+        "đang bị xét xử"
+      ],
+      [
+        "find sb innocent/guilty of sth",
+        "kết luận ai vô tội/có tội"
+      ]
+    ],
+    "vocab": [
+      [
+        "trial (n)",
+        "phiên tòa xét xử"
+      ],
+      [
+        "innocent (adj)",
+        "vô tội"
+      ],
+      [
+        "guilty (adj)",
+        "có tội"
+      ],
+      [
+        "benevolent (adj)",
+        "nhân từ"
+      ],
+      [
+        "naive (adj)",
+        "ngây thơ"
+      ],
+      [
+        "release (v)",
+        "trả tự do"
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "section": "Part 1",
+    "ans": 0,
+    "stem": "When he heard the news, Simon <u class=\"target-word\">got on</u> the next train to London.",
+    "viStem": "Khi nghe tin đó, Simon đã <u>lên</u> chuyến tàu tiếp theo đi Luân Đôn.",
+    "opts": [
+      "got off",
+      "got in",
+      "got of",
+      "got away"
+    ],
+    "viOpts": [
+      "xuống (tàu, xe buýt, máy bay)",
+      "vào trong (xe hơi, taxi, phòng)",
+      "(lỗi chính tả gây nhiễu)",
+      "trốn thoát, đi nghỉ"
+    ],
+    "exp": "get on (the train) = lên tàu >< get off (the train) = xuống tàu.",
+    "trap": "Quan sát kỹ chính tả: A là got off (2 chữ f), còn C là got of (1 chữ f — phương án nhiễu).",
+    "colloc": [
+      [
+        "get on the train/bus",
+        "lên tàu/xe buýt"
+      ],
+      [
+        "get off the train/bus",
+        "xuống tàu/xe buýt"
+      ]
+    ],
+    "vocab": [
+      [
+        "get on (phr.v)",
+        "lên (phương tiện công cộng)"
+      ],
+      [
+        "get off (phr.v)",
+        "xuống (phương tiện công cộng)"
+      ],
+      [
+        "get away (phr.v)",
+        "trốn thoát"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "section": "Part 1",
+    "ans": 2,
+    "stem": "Constant correction of speaking “errors” by a teacher is often <u class=\"target-word\">counter-productive</u>, as student may become afraid to speak at all.",
+    "viStem": "Việc giáo viên liên tục sửa “lỗi” khi nói thường gây <u>phản tác dụng</u>, vì học sinh có thể trở nên sợ không dám nói nữa.",
+    "opts": [
+      "desolate",
+      "fruitless",
+      "effective",
+      "barren"
+    ],
+    "viOpts": [
+      "hoang tàn, hiu quạnh",
+      "vô ích, không có kết quả",
+      "hiệu quả",
+      "cằn cỗi, không sinh sôi"
+    ],
+    "exp": "counter-productive (adj) = phản tác dụng, gây kết quả ngược lại >< effective (adj) = hiệu quả. Fruitless = vô ích (gần nghĩa với counter-productive).",
+    "trap": "Tránh chọn fruitless vì nó mang nghĩa tiêu cực gần giống counter-productive (vô ích/không mang lại kết quả).",
+    "colloc": [
+      [
+        "constant correction",
+        "sự sửa lỗi liên tục"
+      ],
+      [
+        "be afraid to V",
+        "sợ làm gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "counter-productive (adj)",
+        "phản tác dụng"
+      ],
+      [
+        "effective (adj)",
+        "hiệu quả"
+      ],
+      [
+        "fruitless (adj)",
+        "vô ích"
+      ],
+      [
+        "desolate (adj)",
+        "hoang vắng"
+      ],
+      [
+        "barren (adj)",
+        "cằn cỗi"
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "section": "Part 1",
+    "ans": 0,
+    "stem": "During the five-decade history the Asian Games have been <u class=\"target-word\">advancing</u> in all aspects.",
+    "viStem": "Trong suốt lịch sử năm thập kỷ qua, Đại hội Thể thao châu Á đã không ngừng <u>tiến bộ, phát triển</u> về mọi mặt.",
+    "opts": [
+      "holding back",
+      "holding by",
+      "holding to",
+      "holding at"
+    ],
+    "viOpts": [
+      "kìm hãm, giữ lại, thụt lùi",
+      "tuân theo, bám vào (ít dùng)",
+      "bám chặt vào nguyên tắc/ý kiến",
+      "chờ đợi, dừng ở mức"
+    ],
+    "exp": "advance (v) = tiến bộ, phát triển đi lên >< hold back (phr.v) = kìm hãm, cản trở sự phát triển.",
+    "trap": "Các cụm holding by/to/at chỉ khác giới từ — cần thuộc nghĩa chính xác của cụm động từ hold back.",
+    "colloc": [
+      [
+        "in all aspects",
+        "về mọi mặt"
+      ],
+      [
+        "hold back (progress)",
+        "kìm hãm (tiến bộ)"
+      ]
+    ],
+    "vocab": [
+      [
+        "five-decade (adj)",
+        "kéo dài 5 thập kỷ"
+      ],
+      [
+        "advance (v)",
+        "tiến bộ, phát triển"
+      ],
+      [
+        "aspect (n)",
+        "khía cạnh"
+      ],
+      [
+        "hold back (phr.v)",
+        "kìm hãm, ngăn trở"
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "section": "Part 1",
+    "ans": 2,
+    "stem": "Both universities <u class=\"target-word\">speak highly of</u> the programme of student exchange and hope to cooperate more in the future.",
+    "viStem": "Cả hai trường đại học đều <u>đánh giá cao / khen ngợi</u> chương trình trao đổi sinh viên và hy vọng hợp tác nhiều hơn trong tương lai.",
+    "opts": [
+      "resolve a conflict over",
+      "find favor with",
+      "express disapproval of",
+      "voice opinions on"
+    ],
+    "viOpts": [
+      "giải quyết xung đột về",
+      "được ai yêu mến, lấy lòng",
+      "bày tỏ sự không tán thành / chê trách",
+      "bày tỏ ý kiến về"
+    ],
+    "exp": "speak highly of = đánh giá cao, ca ngợi >< express disapproval of = bày tỏ sự phản đối, không tán thành.",
+    "trap": "voice opinions on chỉ mang nghĩa trung tính (nêu ý kiến), chưa đủ sắc thái trái ngược hoàn toàn như express disapproval of.",
+    "colloc": [
+      [
+        "speak highly of sb/sth",
+        "đánh giá cao, khen ngợi"
+      ],
+      [
+        "express disapproval of sth",
+        "bày tỏ sự không tán thành"
+      ],
+      [
+        "student exchange programme",
+        "chương trình trao đổi sinh viên"
+      ]
+    ],
+    "vocab": [
+      [
+        "cooperate (v)",
+        "hợp tác"
+      ],
+      [
+        "resolve (v)",
+        "giải quyết"
+      ],
+      [
+        "disapproval (n)",
+        "sự không tán thành"
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "section": "Part 1",
+    "ans": 2,
+    "stem": "We are now <u class=\"target-word\">a 24/7 society</u> where shops and services must be available all hours.",
+    "viStem": "Hiện nay chúng ta đang sống trong <u>một xã hội hoạt động 24/7</u> nơi các cửa hàng và dịch vụ phải luôn sẵn sàng mọi giờ.",
+    "opts": [
+      "a physical society",
+      "a working society",
+      "an inactive society",
+      "an active society"
+    ],
+    "viOpts": [
+      "một xã hội vật lý / thể chất",
+      "một xã hội lao động",
+      "một xã hội thiếu năng động / trì trệ",
+      "một xã hội năng động"
+    ],
+    "exp": "a 24/7 society = xã hội hoạt động không ngừng suốt 24 giờ mỗi ngày, 7 ngày mỗi tuần >< an inactive society = xã hội không hoạt động, trì trệ.",
+    "trap": "an active society gần nghĩa với 24/7 society — đừng vội chọn nhầm đáp án đồng nghĩa.",
+    "colloc": [
+      [
+        "24/7 society",
+        "xã hội hoạt động suốt ngày đêm"
+      ],
+      [
+        "be available all hours",
+        "mở cửa/sẵn sàng mọi giờ"
+      ]
+    ],
+    "vocab": [
+      [
+        "available (adj)",
+        "sẵn có, mở cửa"
+      ],
+      [
+        "inactive (adj)",
+        "không hoạt động, trì trệ"
+      ],
+      [
+        "physical (adj)",
+        "thuộc thể chất/vật chất"
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "section": "Part 1",
+    "ans": 2,
+    "stem": "In some societies, language is <u class=\"target-word\">associated with</u> social class and education. People judge one’s level in society by the kind of language used.",
+    "viStem": "Ở một số xã hội, ngôn ngữ <u>gắn liền với</u> tầng lớp xã hội và trình độ học vấn. Người ta đánh giá địa vị của một người thông qua loại ngôn ngữ họ sử dụng.",
+    "opts": [
+      "not allowed by",
+      "dissimilar to",
+      "separated from",
+      "connected with"
+    ],
+    "viOpts": [
+      "không được phép bởi",
+      "không giống với, khác với",
+      "tách rời khỏi",
+      "kết nối với, gắn liền với"
+    ],
+    "exp": "be associated with = gắn liền với, liên quan đến >< be separated from = tách rời khỏi. connected with là đồng nghĩa.",
+    "trap": "Dễ nhầm dissimilar to (khác với), nhưng associate nhấn mạnh sự gắn kết/liên hệ nên trái nghĩa là separated from.",
+    "colloc": [
+      [
+        "be associated with sth",
+        "gắn liền với"
+      ],
+      [
+        "be separated from sth",
+        "tách rời khỏi"
+      ],
+      [
+        "social class",
+        "tầng lớp xã hội"
+      ]
+    ],
+    "vocab": [
+      [
+        "judge (v)",
+        "đánh giá, phán xét"
+      ],
+      [
+        "dissimilar (adj)",
+        "khác biệt"
+      ],
+      [
+        "separate (v)",
+        "tách rời"
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "section": "Part 1",
+    "ans": 3,
+    "stem": "There was a <u class=\"target-word\">long period without rain</u> in the countryside last year so the harvest was poor.",
+    "viStem": "Năm ngoái ở vùng quê đã xảy ra một <u>khoảng thời gian dài không có mưa</u> nên vụ mùa bị thất bát.",
+    "opts": [
+      "drought",
+      "famine",
+      "epidemic",
+      "flood"
+    ],
+    "viOpts": [
+      "hạn hán",
+      "nạn đói",
+      "dịch bệnh",
+      "lũ lụt"
+    ],
+    "exp": "a long period without rain = đợt hạn hán (drought) >< flood = lũ lụt, ngập lụt.",
+    "trap": "drought là từ đồng nghĩa trực tiếp với 'a long period without rain'; đọc kỹ yêu cầu OPPOSITE.",
+    "colloc": [
+      [
+        "a poor harvest",
+        "vụ mùa thất bát"
+      ]
+    ],
+    "vocab": [
+      [
+        "drought (n)",
+        "hạn hán"
+      ],
+      [
+        "famine (n)",
+        "nạn đói"
+      ],
+      [
+        "epidemic (n)",
+        "dịch bệnh"
+      ],
+      [
+        "flood (n)",
+        "lũ lụt"
+      ],
+      [
+        "harvest (n)",
+        "vụ mùa"
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "section": "Part 2",
+    "ans": 1,
+    "stem": "I'd like to <u class=\"target-word\">pay some money into</u> my bank account.",
+    "viStem": "Tôi muốn <u>nộp một ít tiền vào</u> tài khoản ngân hàng của mình.",
+    "opts": [
+      "put some money into",
+      "withdraw some money from",
+      "leave some money aside",
+      "give some money out"
+    ],
+    "viOpts": [
+      "bỏ/gửi một ít tiền vào",
+      "rút một ít tiền từ",
+      "để dành một khoản tiền sang một bên",
+      "phân phát tiền ra"
+    ],
+    "exp": "pay money into (an account) = gửi/nộp tiền vào tài khoản >< withdraw money from (an account) = rút tiền từ tài khoản.",
+    "trap": "put some money into là cách diễn đạt đồng nghĩa với pay some money into.",
+    "colloc": [
+      [
+        "pay money into an account",
+        "nộp tiền vào tài khoản"
+      ],
+      [
+        "withdraw money from an account",
+        "rút tiền từ tài khoản"
+      ],
+      [
+        "leave money aside",
+        "để dành tiền"
+      ]
+    ],
+    "vocab": [
+      [
+        "withdraw (v)",
+        "rút (tiền)"
+      ],
+      [
+        "bank account (n)",
+        "tài khoản ngân hàng"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "section": "Part 2",
+    "ans": 2,
+    "stem": "Friendship changed to <u class=\"target-word\">antipathy</u> when the settlers took the Indian’s land.",
+    "viStem": "Tình bạn đã biến thành <u>sự ác cảm / thù ghét</u> khi những người định cư chiếm lấy đất của người bản địa.",
+    "opts": [
+      "hatred",
+      "hostility",
+      "amity",
+      "fright"
+    ],
+    "viOpts": [
+      "lòng căm thù",
+      "sự thù địch",
+      "tình hữu nghị, sự thân thiện",
+      "nỗi sợ hãi"
+    ],
+    "exp": "antipathy (n) = ác cảm, sự thù ghét (cùng nét nghĩa với hatred, hostility) >< amity (n) = tình hữu nghị, mối quan hệ thân ái.",
+    "trap": "hatred và hostility đều đồng nghĩa với antipathy; amity là từ hiếm hơn có nghĩa ngược lại hoàn toàn (thân thiện/hữu hảo).",
+    "colloc": [
+      [
+        "change to sth",
+        "chuyển thành cái gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "antipathy (n)",
+        "ác cảm, sự ghét bỏ"
+      ],
+      [
+        "amity (n)",
+        "tình hữu nghị"
+      ],
+      [
+        "hostility (n)",
+        "sự thù địch"
+      ],
+      [
+        "hatred (n)",
+        "lòng căm ghét"
+      ],
+      [
+        "settler (n)",
+        "người định cư"
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "section": "Part 2",
+    "ans": 2,
+    "stem": "– “Edwards seems <u class=\"target-word\">like a dog with two tails</u> this morning.”<br>– “Have you heard the news? His wife gave birth to a baby boy early this morning.”",
+    "viStem": "– “Sáng nay trông Edwards <u>vui mừng như mở cờ trong bụng</u>.”<br>– “Cậu nghe tin chưa? Vợ anh ấy vừa sinh một bé trai hồi sáng sớm đấy.”",
+    "opts": [
+      "extremely pleased",
+      "exhausted",
+      "extremely disappointed",
+      "very proud"
+    ],
+    "viOpts": [
+      "vô cùng hài lòng, mừng rỡ",
+      "kiệt sức",
+      "vô cùng thất vọng",
+      "rất tự hào"
+    ],
+    "exp": "like a dog with two tails (idiom) = vô cùng sung sướng, hân hoan (= extremely pleased) >< extremely disappointed = vô cùng thất vọng. (Bản PDF gốc gõ nhầm 'dissapointed' -> đã chuẩn hóa chính tả.)",
+    "trap": "Cẩn thận đọc ngữ cảnh (vợ sinh con trai) để không chọn nhầm exhausted hoặc đáp án đồng nghĩa extremely pleased.",
+    "colloc": [
+      [
+        "like a dog with two tails",
+        "rất vui sướng, hân hoan"
+      ],
+      [
+        "give birth to sb",
+        "sinh hạ ai"
+      ]
+    ],
+    "vocab": [
+      [
+        "exhausted (adj)",
+        "kiệt sức"
+      ],
+      [
+        "disappointed (adj)",
+        "thất vọng"
+      ],
+      [
+        "pleased (adj)",
+        "hài lòng, vui mừng"
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "section": "Part 2",
+    "ans": 3,
+    "stem": "The bank announced that it was to <u class=\"target-word\">merge</u> with another of the high street banks.",
+    "viStem": "Ngân hàng thông báo sẽ <u>sáp nhập</u> với một ngân hàng lớn khác ở trung tâm.",
+    "opts": [
+      "assemble",
+      "cooperate",
+      "associate",
+      "separate"
+    ],
+    "viOpts": [
+      "tập hợp, lắp ráp",
+      "hợp tác",
+      "liên kết, gắn kết",
+      "tách rời, chia tách"
+    ],
+    "exp": "merge (with) = sáp nhập, hợp nhất >< separate = tách ra, chia rời.",
+    "trap": "assemble, cooperate và associate đều mang sắc thái kết hợp/gần gũi thay vì chia tách.",
+    "colloc": [
+      [
+        "merge with sth",
+        "sáp nhập với"
+      ],
+      [
+        "high street bank",
+        "ngân hàng thương mại lớn"
+      ]
+    ],
+    "vocab": [
+      [
+        "announce (v)",
+        "thông báo"
+      ],
+      [
+        "merge (v)",
+        "sáp nhập"
+      ],
+      [
+        "separate (v)",
+        "tách ra"
+      ],
+      [
+        "assemble (v)",
+        "tập hợp/lắp ráp"
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "section": "Part 2",
+    "ans": 3,
+    "stem": "Organized research may discourage <u class=\"target-word\">novel</u> approaches and inhibit creativity, so seminal discoveries are still likely to be made by inventors in the classic individualistic tradition.",
+    "viStem": "Nghiên cứu có tổ chức có thể làm nản lòng các cách tiếp cận <u>mới lạ</u> và kìm hãm sự sáng tạo, nên những phát hiện có tính đột phá vẫn dễ được tạo ra bởi các nhà phát minh theo truyền thống cá nhân cổ điển.",
+    "opts": [
+      "coherent",
+      "unbiased",
+      "varied",
+      "common"
+    ],
+    "viOpts": [
+      "mạch lạc, chặt chẽ",
+      "khách quan, không thiên vị",
+      "đa dạng",
+      "phổ biến, bình thường, cũ kỹ"
+    ],
+    "exp": "novel (adj) = mới lạ, độc đáo, chưa từng có >< common (adj) = phổ biến, bình thường, quen thuộc.",
+    "trap": "Đừng nhầm tính từ novel (mới lạ, độc đáo) với danh từ novel (tiểu thuyết).",
+    "colloc": [
+      [
+        "novel approaches",
+        "những cách tiếp cận mới lạ"
+      ],
+      [
+        "inhibit creativity",
+        "kìm hãm sáng tạo"
+      ]
+    ],
+    "vocab": [
+      [
+        "novel (adj)",
+        "mới lạ, độc đáo"
+      ],
+      [
+        "inhibit (v)",
+        "kìm hãm"
+      ],
+      [
+        "seminal (adj)",
+        "có ảnh hưởng sâu rộng, đột phá"
+      ],
+      [
+        "coherent (adj)",
+        "mạch lạc"
+      ],
+      [
+        "unbiased (adj)",
+        "không thiên vị"
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "section": "Part 2",
+    "ans": 1,
+    "stem": "The caffeine in coffee <u class=\"target-word\">invigorates</u> a coffee drinker.",
+    "viStem": "Chất caffein trong cà phê giúp <u>tiếp thêm sinh lực / làm tỉnh táo</u> cho người uống.",
+    "opts": [
+      "galvanizes",
+      "fatigues",
+      "activates",
+      "extrudes"
+    ],
+    "viOpts": [
+      "kích thích mạnh, thúc đẩy hành động",
+      "làm mệt mỏi, kiệt sức",
+      "kích hoạt",
+      "đẩy ra, ép ra"
+    ],
+    "exp": "invigorate (v) = tiếp thêm sức sống, làm phấn chấn/tỉnh táo (= galvanize, activate) >< fatigue (v) = làm mệt mỏi, làm suy kiệt.",
+    "trap": "galvanizes và activates đều gần nghĩa tích cực với invigorates.",
+    "colloc": [
+      [
+        "invigorate sb",
+        "tiếp thêm năng lượng cho ai"
+      ]
+    ],
+    "vocab": [
+      [
+        "invigorate (v)",
+        "tiếp thêm sinh lực"
+      ],
+      [
+        "fatigue (v/n)",
+        "làm mệt mỏi / sự mệt mỏi"
+      ],
+      [
+        "galvanize (v)",
+        "kích thích, thôi thúc"
+      ],
+      [
+        "extrude (v)",
+        "ép đùn, đẩy ra"
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "section": "Part 2",
+    "ans": 0,
+    "stem": "A good auditorium will ensure that the sound is <u class=\"target-word\">able to be heard</u>.",
+    "viStem": "Một khán phòng tốt sẽ đảm bảo âm thanh <u>có thể nghe thấy được</u>.",
+    "opts": [
+      "inaudible",
+      "illegitimate",
+      "inedible",
+      "illegible"
+    ],
+    "viOpts": [
+      "không thể nghe thấy",
+      "bất hợp pháp, không chính đáng",
+      "không ăn được",
+      "không thể đọc được (chữ viết)"
+    ],
+    "exp": "able to be heard = audible (có thể nghe thấy) >< inaudible = không thể nghe thấy.",
+    "trap": "Phân biệt nhóm tính từ phủ định: inaudible (không nghe được) · illegible (chữ khó đọc) · inedible (không ăn được) · illegitimate (bất hợp pháp).",
+    "colloc": [
+      [
+        "ensure that + clause",
+        "đảm bảo rằng"
+      ]
+    ],
+    "vocab": [
+      [
+        "auditorium (n)",
+        "khán phòng"
+      ],
+      [
+        "inaudible (adj)",
+        "không nghe thấy được"
+      ],
+      [
+        "illegitimate (adj)",
+        "bất hợp pháp"
+      ],
+      [
+        "inedible (adj)",
+        "không ăn được"
+      ],
+      [
+        "illegible (adj)",
+        "khó đọc"
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "section": "Part 2",
+    "ans": 0,
+    "stem": "In remote communities, it's important to <u class=\"target-word\">replenish</u> stocks before the winter sets in.",
+    "viStem": "Ở các cộng đồng hẻo lánh, việc <u>bổ sung thêm / làm đầy lại</u> nguồn dự trữ trước khi mùa đông bắt đầu là rất quan trọng.",
+    "opts": [
+      "empty",
+      "repeat",
+      "remake",
+      "refill"
+    ],
+    "viOpts": [
+      "làm cạn kiệt, làm trống rỗng",
+      "lặp lại",
+      "làm lại",
+      "đổ đầy lại"
+    ],
+    "exp": "replenish (v) = làm đầy lại, bổ sung thêm (= refill) >< empty (v) = làm trống rỗng, dùng hết.",
+    "trap": "refill là từ đồng nghĩa! Đồng thời lưu ý câu 28 lặp lại câu này nhưng đảo thứ tự A và D.",
+    "colloc": [
+      [
+        "replenish stocks",
+        "bổ sung nguồn dự trữ"
+      ],
+      [
+        "winter sets in",
+        "mùa đông bắt đầu kéo đến"
+      ]
+    ],
+    "vocab": [
+      [
+        "remote (adj)",
+        "hẻo lánh, xa xôi"
+      ],
+      [
+        "replenish (v)",
+        "bổ sung, làm đầy lại"
+      ],
+      [
+        "stock (n)",
+        "nguồn dự trữ/hàng tồn"
+      ],
+      [
+        "refill (v)",
+        "làm đầy lại"
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "section": "Part 2",
+    "ans": 2,
+    "stem": "Sorry, I can’t come to your party. I am <u class=\"target-word\">snowed under with</u> work at the moment.",
+    "viStem": "Xin lỗi nhé, mình không thể đến bữa tiệc của cậu được. Lúc này mình đang <u>bận ngập đầu với</u> công việc.",
+    "opts": [
+      "busy with",
+      "interested in",
+      "free from",
+      "relaxed about"
+    ],
+    "viOpts": [
+      "bận rộn với",
+      "quan tâm, hứng thú với",
+      "rảnh rỗi, không bị vướng bận khỏi",
+      "thoải mái về"
+    ],
+    "exp": "be snowed under with (idiom) = bị ngập đầu trong công việc, rất bận (= busy with) >< be free from = không bị vướng bận, thoát khỏi.",
+    "trap": "busy with là từ đồng nghĩa; relaxed about thiên về thái độ tâm lý (thoải mái), còn free from nhấn mạnh không còn bị đè nặng bởi công việc.",
+    "colloc": [
+      [
+        "be snowed under with work",
+        "bận ngập đầu với công việc"
+      ],
+      [
+        "be free from sth",
+        "không bị vướng bận/ảnh hưởng bởi"
+      ]
+    ],
+    "vocab": [
+      [
+        "at the moment",
+        "vào lúc này"
+      ],
+      [
+        "relaxed (adj)",
+        "thoải mái, thư giãn"
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "section": "Part 2",
+    "ans": 1,
+    "stem": "Drivers are advised to get enough petrol because filling stations are <u class=\"target-word\">few and far between</u> on the highway.",
+    "viStem": "Các tài xế được khuyên nên đổ đủ xăng vì các trạm xăng <u>rất thưa thớt, hiếm gặp</u> trên đường cao tốc.",
+    "opts": [
+      "impossible to reach",
+      "easy to find",
+      "unlikely to happen",
+      "difficult to access"
+    ],
+    "viOpts": [
+      "không thể tiếp cận",
+      "dễ tìm thấy",
+      "khó có khả năng xảy ra",
+      "khó tiếp cận"
+    ],
+    "exp": "few and far between (idiom) = rất ít, thưa thớt, khó gặp >< easy to find = dễ tìm thấy (xuất hiện nhiều).",
+    "trap": "difficult to access và impossible to reach đều mang nét nghĩa tiêu cực gần giống ngữ cảnh hiếm gặp.",
+    "colloc": [
+      [
+        "be advised to V",
+        "được khuyên nên làm gì"
+      ],
+      [
+        "few and far between",
+        "hiếm hoi, thưa thớt"
+      ]
+    ],
+    "vocab": [
+      [
+        "petrol (n)",
+        "xăng"
+      ],
+      [
+        "filling station (n)",
+        "trạm xăng"
+      ],
+      [
+        "highway (n)",
+        "đường cao tốc"
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "section": "Part 3",
+    "ans": 3,
+    "stem": "Strongly <u class=\"target-word\">advocating</u> healthy foods, Jane doesn’t eat any chocolate.",
+    "viStem": "<u>Ủng hộ mạnh mẽ</u> thực phẩm lành mạnh nên Jane không hề ăn bất kỳ miếng sô-cô-la nào.",
+    "opts": [
+      "denying",
+      "supporting",
+      "advising",
+      "impugning"
+    ],
+    "viOpts": [
+      "phủ nhận, từ chối",
+      "ủng hộ, hỗ trợ",
+      "khuyên bảo",
+      "phản bác, công kích, nghi ngờ tính đúng đắn"
+    ],
+    "exp": "advocate (v) = ủng hộ, cổ vũ công khai (= support) >< impugn (v) = công kích, phản bác, bác bỏ tính đúng đắn/uy tín.",
+    "trap": "Nhiều bạn chọn nhầm denying (phủ nhận). Nhưng cặp từ học thuật chuẩn đối nghĩa trực tiếp với advocate (ủng hộ) là impugn (phản bác, công kích).",
+    "colloc": [
+      [
+        "strongly advocate sth",
+        "ủng hộ mạnh mẽ điều gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "advocate (v)",
+        "ủng hộ, cổ súy"
+      ],
+      [
+        "impugn (v)",
+        "công kích, phản bác"
+      ],
+      [
+        "deny (v)",
+        "phủ nhận"
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "section": "Part 3",
+    "ans": 3,
+    "stem": "Biologists have introduced a global list of endangered and <u class=\"target-word\">vulnerable</u> animal species.",
+    "viStem": "Các nhà sinh vật học đã công bố một danh sách toàn cầu gồm các loài động vật đang nguy cấp và <u>dễ bị tổn thương</u>.",
+    "opts": [
+      "weak and easily hurt",
+      "small but invaluable",
+      "tare and specious",
+      "strong and not easily hurt"
+    ],
+    "viOpts": [
+      "yếu đuối và dễ bị tổn thương",
+      "nhỏ bé nhưng vô giá",
+      "(phương án nhiễu trong đề gốc)",
+      "mạnh mẽ và khó bị tổn thương"
+    ],
+    "exp": "vulnerable (adj) = dễ bị tổn thương (= weak and easily hurt) >< strong and not easily hurt = mạnh mẽ và khó bị tổn thương. (Bản gốc ghi 'introducted' đã sửa chính tả; giữ nguyên C 'tare and specious' theo đề gốc.)",
+    "trap": "A (weak and easily hurt) là nghĩa đồng nghĩa trực tiếp của vulnerable — đừng chọn nhầm!",
+    "colloc": [
+      [
+        "endangered species",
+        "loài có nguy cơ tuyệt chủng"
+      ],
+      [
+        "vulnerable species",
+        "loài dễ bị tổn thương"
+      ]
+    ],
+    "vocab": [
+      [
+        "biologist (n)",
+        "nhà sinh vật học"
+      ],
+      [
+        "vulnerable (adj)",
+        "dễ bị tổn thương"
+      ],
+      [
+        "endangered (adj)",
+        "bị đe dọa, nguy cấp"
+      ],
+      [
+        "invaluable (adj)",
+        "vô giá"
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "section": "Part 3",
+    "ans": 3,
+    "stem": "This shouldn’t be too <u class=\"target-word\">taxing</u> for you.",
+    "viStem": "Việc này chắc sẽ không quá <u>khó khăn / đòi hỏi nhiều công sức</u> đối với bạn đâu.",
+    "opts": [
+      "relaxing",
+      "demanding",
+      "comfortable",
+      "easy"
+    ],
+    "viOpts": [
+      "thư giãn, thoải mái",
+      "đòi hỏi cao, khắt khe",
+      "dễ chịu, tiện nghi",
+      "dễ dàng"
+    ],
+    "exp": "taxing (adj) = đòi hỏi nhiều sức lực/trí óc, khó khăn (= demanding) >< easy (adj) = dễ dàng.",
+    "trap": "demanding là đồng nghĩa! Còn relaxing/comfortable thiên về cảm giác thư thái, không sát nghĩa trái ngược bằng easy trong cấu trúc 'too + adj + for sb'.",
+    "colloc": [
+      [
+        "too taxing for sb",
+        "quá sức/khó nhằn với ai"
+      ]
+    ],
+    "vocab": [
+      [
+        "taxing (adj)",
+        "khó nhằn, tốn sức"
+      ],
+      [
+        "demanding (adj)",
+        "đòi hỏi cao"
+      ],
+      [
+        "comfortable (adj)",
+        "thoải mái, dễ chịu"
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "section": "Part 3",
+    "ans": 3,
+    "stem": "Fruit and vegetables grew in <u class=\"target-word\">abundance</u> on the island. The islanders even exported the surplus.",
+    "viStem": "Trái cây và rau củ phát triển <u>dồi dào, phong phú</u> trên hòn đảo. Người dân trên đảo thậm chí còn xuất khẩu cả phần dư thừa.",
+    "opts": [
+      "sufficiency",
+      "large quantity",
+      "excess",
+      "small quantity"
+    ],
+    "viOpts": [
+      "sự đầy đủ",
+      "số lượng lớn",
+      "sự dư thừa",
+      "số lượng ít, khan hiếm"
+    ],
+    "exp": "abundance (n) = sự phong phú, dồi dào (= large quantity, excess) >< small quantity = số lượng ít ỏi.",
+    "trap": "Cả A (sufficiency), B (large quantity) và C (excess) đều mang nghĩa đủ/nhiều/dư thừa.",
+    "colloc": [
+      [
+        "in abundance",
+        "dồi dào, nhiều vô kể"
+      ],
+      [
+        "export the surplus",
+        "xuất khẩu phần dư thừa"
+      ]
+    ],
+    "vocab": [
+      [
+        "abundance (n)",
+        "sự dồi dào"
+      ],
+      [
+        "surplus (n)",
+        "phần dư thừa"
+      ],
+      [
+        "sufficiency (n)",
+        "sự đủ dùng"
+      ],
+      [
+        "excess (n)",
+        "sự vượt mức/dư thừa"
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "section": "Part 3",
+    "ans": 0,
+    "stem": "For most male spiders courtship is a <u class=\"target-word\">perilous</u> procedure, for they may be eaten by females.",
+    "viStem": "Đối với hầu hết nhện đực, việc tán tỉnh bạn tình là một quá trình <u>nguy hiểm</u>, vì chúng có thể bị con cái ăn thịt.",
+    "opts": [
+      "safe",
+      "dangerous",
+      "complicated",
+      "peculiar"
+    ],
+    "viOpts": [
+      "an toàn",
+      "nguy hiểm",
+      "phức tạp",
+      "kỳ lạ, đặc biệt"
+    ],
+    "exp": "perilous (adj) = nguy hiểm, đầy rủi ro (= dangerous) >< safe (adj) = an toàn.",
+    "trap": "dangerous là từ đồng nghĩa trực tiếp với perilous.",
+    "colloc": [
+      [
+        "a perilous procedure",
+        "quá trình đầy nguy hiểm"
+      ]
+    ],
+    "vocab": [
+      [
+        "courtship (n)",
+        "sự tán tỉnh/ghép đôi"
+      ],
+      [
+        "perilous (adj)",
+        "nguy hiểm"
+      ],
+      [
+        "procedure (n)",
+        "quy trình"
+      ],
+      [
+        "peculiar (adj)",
+        "kỳ lạ"
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "section": "Part 3",
+    "ans": 2,
+    "stem": "A chronic lack of sleep may make us <u class=\"target-word\">irritable</u> and reduces our motivation to work.",
+    "viStem": "Thiếu ngủ kinh niên có thể khiến chúng ta <u>dễ cáu gắt</u> và làm giảm động lực làm việc.",
+    "opts": [
+      "miserable",
+      "responsive",
+      "calm",
+      "uncomfortable"
+    ],
+    "viOpts": [
+      "khốn khổ, buồn bã",
+      "nhạy bén, phản hồi tốt",
+      "bình tĩnh, điềm tĩnh",
+      "không thoải mái"
+    ],
+    "exp": "irritable (adj) = dễ cáu kỉnh, bực bội >< calm (adj) = điềm tĩnh, bình tĩnh.",
+    "trap": "miserable và uncomfortable đều là cảm xúc tiêu cực; không phải từ trái nghĩa của irritable.",
+    "colloc": [
+      [
+        "a chronic lack of sleep",
+        "thiếu ngủ kinh niên"
+      ],
+      [
+        "motivation to work",
+        "động lực làm việc"
+      ]
+    ],
+    "vocab": [
+      [
+        "chronic (adj)",
+        "mãn tính, kinh niên"
+      ],
+      [
+        "irritable (adj)",
+        "dễ cáu gắt"
+      ],
+      [
+        "calm (adj)",
+        "điềm tĩnh"
+      ],
+      [
+        "miserable (adj)",
+        "khổ sở"
+      ],
+      [
+        "responsive (adj)",
+        "nhạy bén"
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "section": "Part 3",
+    "ans": 0,
+    "stem": "I <u class=\"target-word\">am at a loss</u> to how you are going to pass your subjects without studying. All you do is to play video games all day.",
+    "viStem": "Tôi <u>bó tay / không hiểu nổi</u> làm sao bạn có thể qua môn mà không chịu học hành gì cả. Cả ngày bạn chỉ toàn chơi điện tử.",
+    "opts": [
+      "know a lot",
+      "try to understand",
+      "lose the game",
+      "feel like a stranger"
+    ],
+    "viOpts": [
+      "biết rất rõ, hiểu nhiều",
+      "cố gắng hiểu",
+      "thua trò chơi",
+      "cảm thấy như người lạ"
+    ],
+    "exp": "be at a loss (idiom) = bối rối, hoàn toàn không biết/không hiểu gì >< know a lot = biết rõ, hiểu nhiều.",
+    "trap": "Đừng dịch đen chữ 'loss' thành 'thua cuộc' (lose the game).",
+    "colloc": [
+      [
+        "be at a loss (for words / how to V)",
+        "bối rối, không biết phải làm sao"
+      ]
+    ],
+    "vocab": [
+      [
+        "at a loss (idiom)",
+        "bó tay, không hiểu nổi"
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "section": "Part 3",
+    "ans": 3,
+    "stem": "In remote communities, it’s important to <u class=\"target-word\">replenish</u> stocks before the winter sets in.",
+    "viStem": "Ở các cộng đồng hẻo lánh, việc <u>bổ sung thêm / làm đầy lại</u> nguồn dự trữ trước khi mùa đông bắt đầu là rất quan trọng.",
+    "opts": [
+      "refill",
+      "repeat",
+      "remake",
+      "empty"
+    ],
+    "viOpts": [
+      "đổ đầy lại",
+      "lặp lại",
+      "làm lại",
+      "làm cạn kiệt, làm trống rỗng"
+    ],
+    "exp": "replenish (v) = làm đầy lại, bổ sung (= refill) >< empty (v) = làm trống rỗng, cạn kiệt.",
+    "trap": "CÂU TRÙNG ĐỀ GỐC (giống câu 18) nhưng ĐẢO vị trí A và D: ở đây đáp án đúng là D (empty), không phải A (refill)!",
+    "colloc": [
+      [
+        "replenish stocks",
+        "bổ sung hàng dự trữ"
+      ]
+    ],
+    "vocab": [
+      [
+        "replenish (v)",
+        "làm đầy lại"
+      ],
+      [
+        "empty (v)",
+        "làm trống rỗng"
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "section": "Part 3",
+    "ans": 0,
+    "stem": "He takes his dates to <u class=\"target-word\">intimate</u> restaurants where there is candlelight.",
+    "viStem": "Anh ấy đưa bạn gái đến những nhà hàng <u>ấm cúng, riêng tư</u> nơi có ánh nến.",
+    "opts": [
+      "large and brightly lit",
+      "noisy",
+      "quiet",
+      "dark"
+    ],
+    "viOpts": [
+      "rộng lớn và sáng trưng",
+      "ồn ào",
+      "yên tĩnh",
+      "tối tăm"
+    ],
+    "exp": "intimate (restaurant) = ấm cúng, nhỏ nhắn và riêng tư (kết hợp với ánh nến dịu nhẹ) >< large and brightly lit = rộng lớn và sáng choang.",
+    "trap": "Nhiều thí sinh vội chọn noisy vì nghĩ ngược với quiet, nhưng không gian nhà hàng 'intimate + candlelight' đối lập trực tiếp nhất với 'large and brightly lit'.",
+    "colloc": [
+      [
+        "intimate atmosphere/restaurant",
+        "không gian/nhà hàng ấm cúng, thân mật"
+      ],
+      [
+        "brightly lit",
+        "được chiếu sáng rực rỡ"
+      ]
+    ],
+    "vocab": [
+      [
+        "intimate (adj)",
+        "ấm cúng, thân mật"
+      ],
+      [
+        "candlelight (n)",
+        "ánh nến"
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "section": "Part 3",
+    "ans": 2,
+    "stem": "His physical condition was not an <u class=\"target-word\">impediment</u> to his career as a violinist. He has won a lot of prizes.",
+    "viStem": "Tình trạng thể chất không phải là <u>rào cản / trở ngại</u> đối với sự nghiệp nghệ sĩ vĩ cầm của anh ấy. Anh ấy đã giành được rất nhiều giải thưởng.",
+    "opts": [
+      "barrier",
+      "difficulty",
+      "advantage",
+      "disadvantage"
+    ],
+    "viOpts": [
+      "rào cản",
+      "khó khăn",
+      "lợi thế, thuận lợi",
+      "bất lợi"
+    ],
+    "exp": "impediment (n) = rào cản, sự cản trở (= barrier, difficulty, disadvantage) >< advantage (n) = lợi thế, ưu điểm.",
+    "trap": "Cả A (barrier), B (difficulty) và D (disadvantage) đều đồng nghĩa với impediment.",
+    "colloc": [
+      [
+        "an impediment to sth",
+        "rào cản đối với việc gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "impediment (n)",
+        "rào cản, trở ngại"
+      ],
+      [
+        "barrier (n)",
+        "chướng ngại vật"
+      ],
+      [
+        "advantage (n)",
+        "lợi thế"
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "section": "Part 4",
+    "ans": 0,
+    "stem": "Wendy is <u class=\"target-word\">on the horns of a dilemma</u>: she just wonders whether to go for a picnic with her friends or to stay at home with her family.",
+    "viStem": "Wendy đang <u>ở thế tiến thoái lưỡng nan (khó lựa chọn)</u>: cô ấy phân vân không biết nên đi dã ngoại với bạn bè hay ở nhà với gia đình.",
+    "opts": [
+      "able to make a choice",
+      "eager to make a plan",
+      "unready to make up her mind",
+      "unwilling to make a decision"
+    ],
+    "viOpts": [
+      "có thể đưa ra lựa chọn",
+      "háo hức lập kế hoạch",
+      "chưa sẵn sàng quyết định",
+      "không muốn đưa ra quyết định"
+    ],
+    "exp": "on the horns of a dilemma (idiom) = tiến thoái lưỡng nan, khó chọn lựa giữa hai phương án >< able to make a choice = có thể dễ dàng lựa chọn.",
+    "trap": "C (unready to make up her mind) và D (unwilling to make a decision) đều gần nghĩa với trạng thái do dự của idiom.",
+    "colloc": [
+      [
+        "on the horns of a dilemma",
+        "tiến thoái lưỡng nan"
+      ],
+      [
+        "make up one's mind",
+        "đưa ra quyết định"
+      ]
+    ],
+    "vocab": [
+      [
+        "dilemma (n)",
+        "tình thế khó xử"
+      ],
+      [
+        "unwilling (adj)",
+        "không sẵn lòng"
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "section": "Part 4",
+    "ans": 0,
+    "stem": "The young are now far more <u class=\"target-word\">materialistic</u> than their precedents years ago.",
+    "viStem": "Giới trẻ ngày nay <u>nặng về vật chất / thực dụng</u> hơn nhiều so với các thế hệ trước đây.",
+    "opts": [
+      "spiritual",
+      "greedy",
+      "object-oriented",
+      "monetary"
+    ],
+    "viOpts": [
+      "thuộc về tinh thần",
+      "tham lam",
+      "hướng tới vật thể/đồ vật",
+      "liên quan đến tiền tệ"
+    ],
+    "exp": "materialistic (adj) = thiên về vật chất >< spiritual (adj) = thuộc về tinh thần.",
+    "trap": "greedy và monetary đều mang sắc thái vật chất/tiền bạc (gần nghĩa với materialistic).",
+    "colloc": [
+      [
+        "far more + adj",
+        "hơn nhiều (nhấn mạnh so sánh hơn)"
+      ]
+    ],
+    "vocab": [
+      [
+        "materialistic (adj)",
+        "nặng vật chất"
+      ],
+      [
+        "spiritual (adj)",
+        "thuộc tinh thần"
+      ],
+      [
+        "precedent (n)",
+        "tiền lệ/thế hệ trước"
+      ],
+      [
+        "monetary (adj)",
+        "thuộc tiền tệ"
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "section": "Part 4",
+    "ans": 3,
+    "stem": "I’m sorry I can’t come out this weekend – I’m <u class=\"target-word\">up to my ears</u> in work.",
+    "viStem": "Xin lỗi, cuối tuần này mình không đi chơi được – mình đang <u>bận ngập đầu</u> vì công việc.",
+    "opts": [
+      "very scared",
+      "very busy",
+      "very bored",
+      "very idle"
+    ],
+    "viOpts": [
+      "rất sợ hãi",
+      "rất bận rộn",
+      "rất chán",
+      "rất nhàn rỗi, rảnh rỗi"
+    ],
+    "exp": "be up to one's ears in work (idiom) = bận tối mắt tối mũi (= very busy) >< very idle = rất nhàn rỗi, không có việc gì làm.",
+    "trap": "very busy là nghĩa đồng nghĩa; còn very bored chỉ cảm giác nhàm chán, không trái nghĩa trực tiếp bằng very idle.",
+    "colloc": [
+      [
+        "be up to one's ears in sth",
+        "bận ngập đầu với cái gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "idle (adj)",
+        "nhàn rỗi, rảnh rỗi, không làm gì"
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "section": "Part 4",
+    "ans": 1,
+    "stem": "The nominating committee always meet <u class=\"target-word\">behind closed doors</u>, lest its deliberations become known prematurely.",
+    "viStem": "Ủy ban đề cử luôn họp <u>kín / bí mật</u>, kẻo các cuộc thảo luận bị lộ ra quá sớm.",
+    "opts": [
+      "dangerously",
+      "publicly",
+      "privately",
+      "safely"
+    ],
+    "viOpts": [
+      "một cách nguy hiểm",
+      "một cách công khai",
+      "một cách riêng tư, kín đáo",
+      "một cách an toàn"
+    ],
+    "exp": "behind closed doors (idiom) = họp kín, bí mật (= privately) >< publicly = công khai trước mọi người.",
+    "trap": "privately là từ đồng nghĩa trực tiếp với behind closed doors.",
+    "colloc": [
+      [
+        "behind closed doors",
+        "bí mật, họp kín"
+      ],
+      [
+        "lest + S + (should) + V",
+        "kẻo mà, phòng khi"
+      ]
+    ],
+    "vocab": [
+      [
+        "committee (n)",
+        "ủy ban"
+      ],
+      [
+        "deliberation (n)",
+        "sự thảo luận kỹ lưỡng"
+      ],
+      [
+        "prematurely (adv)",
+        "quá sớm, vội vàng"
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "section": "Part 4",
+    "ans": 1,
+    "stem": "They protested about the <u class=\"target-word\">inhumane</u> treatment of the prisoners.",
+    "viStem": "Họ đã biểu tình phản đối cách đối xử <u>vô nhân đạo</u> đối với các tù nhân.",
+    "opts": [
+      "cold blooded",
+      "warmhearted",
+      "vicious",
+      "callous"
+    ],
+    "viOpts": [
+      "máu lạnh, nhẫn tâm",
+      "ấm áp, nhân hậu",
+      "hung ác, độc ác",
+      "vô cảm, tàn nhẫn"
+    ],
+    "exp": "inhumane (adj) = vô nhân đạo, tàn nhẫn (= cold-blooded, vicious, callous) >< warmhearted (adj) = ấm áp, giàu lòng nhân ái.",
+    "trap": "Tiền tố in- phủ định nghĩa humane (nhân đạo) thành inhumane; 3 phương án A, C, D đều là đồng nghĩa.",
+    "colloc": [
+      [
+        "protest about/against sth",
+        "phản đối việc gì"
+      ],
+      [
+        "inhumane treatment",
+        "sự đối xử vô nhân đạo"
+      ]
+    ],
+    "vocab": [
+      [
+        "inhumane (adj)",
+        "vô nhân đạo"
+      ],
+      [
+        "warmhearted (adj)",
+        "tốt bụng, nhân hậu"
+      ],
+      [
+        "vicious (adj)",
+        "độc ác"
+      ],
+      [
+        "callous (adj)",
+        "vô tâm, nhẫn tâm"
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "section": "Part 4",
+    "ans": 2,
+    "stem": "Are you looking for a temporary or a <u class=\"target-word\">permanent</u> job?",
+    "viStem": "Bạn đang tìm một công việc tạm thời hay một công việc <u>lâu dài, ổn định</u>?",
+    "opts": [
+      "fierce",
+      "stable",
+      "fleeting",
+      "loose"
+    ],
+    "viOpts": [
+      "dữ dội, hung dữ",
+      "ổn định",
+      "thoáng qua, ngắn ngủi",
+      "lỏng lẻo"
+    ],
+    "exp": "permanent (adj) = lâu dài, cố định, vĩnh viễn (= stable) >< fleeting (adj) = thoáng qua, ngắn ngủi, tạm thời.",
+    "trap": "stable là từ gần nghĩa với permanent; fleeting mới là từ trái nghĩa (ngắn ngủi, nhất thời).",
+    "colloc": [
+      [
+        "temporary / permanent job",
+        "công việc tạm thời / lâu dài"
+      ]
+    ],
+    "vocab": [
+      [
+        "permanent (adj)",
+        "lâu dài, vĩnh viễn"
+      ],
+      [
+        "temporary (adj)",
+        "tạm thời"
+      ],
+      [
+        "fleeting (adj)",
+        "thoáng qua"
+      ],
+      [
+        "fierce (adj)",
+        "dữ dội"
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "section": "Part 4",
+    "ans": 2,
+    "stem": "James could not tell his parents about his many animal friends in the forest and the exciting things that he saw, but he found another way to <u class=\"target-word\">express himself</u>.",
+    "viStem": "James không thể kể với bố mẹ về những người bạn động vật trong rừng và bao điều thú vị cậu đã thấy, nhưng cậu đã tìm ra cách khác để <u>bày tỏ bản thân</u>.",
+    "opts": [
+      "write his thoughts",
+      "speak with voice",
+      "keep silent",
+      "communicate"
+    ],
+    "viOpts": [
+      "viết ra suy nghĩ của mình",
+      "nói thành tiếng",
+      "giữ im lặng",
+      "giao tiếp"
+    ],
+    "exp": "express oneself = diễn đạt suy nghĩ, bộc lộ cảm xúc (tương tự communicate, write thoughts) >< keep silent = giữ im lặng, không bày tỏ gì.",
+    "trap": "A, B và D đều là những cách thể hiện bản thân (gần nghĩa với express himself).",
+    "colloc": [
+      [
+        "express oneself",
+        "bày tỏ/diễn đạt bản thân"
+      ],
+      [
+        "keep silent",
+        "giữ im lặng"
+      ]
+    ],
+    "vocab": [
+      [
+        "express (v)",
+        "diễn đạt, bộc lộ"
+      ],
+      [
+        "communicate (v)",
+        "giao tiếp"
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "section": "Part 4",
+    "ans": 1,
+    "stem": "We are ready to be <u class=\"target-word\">answerable</u> to the manager for anything that goes wrong.",
+    "viStem": "Chúng tôi sẵn sàng <u>chịu trách nhiệm</u> trước người quản lý về bất kỳ điều gì xảy ra sai sót.",
+    "opts": [
+      "responsible",
+      "irresponsible",
+      "accountable",
+      "dutiful"
+    ],
+    "viOpts": [
+      "có trách nhiệm",
+      "vô trách nhiệm",
+      "chịu trách nhiệm giải trình",
+      "tận tụy, có trách nhiệm"
+    ],
+    "exp": "be answerable to sb for sth = chịu trách nhiệm trước ai về việc gì (= responsible, accountable, dutiful) >< irresponsible = vô trách nhiệm.",
+    "trap": "Chú ý tiền tố ir- của irresponsible; cả 3 đáp án còn lại đều mang nghĩa đồng nghĩa.",
+    "colloc": [
+      [
+        "be answerable to sb for sth",
+        "chịu trách nhiệm trước ai về điều gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "answerable (adj)",
+        "phải chịu trách nhiệm"
+      ],
+      [
+        "accountable (adj)",
+        "chịu trách nhiệm"
+      ],
+      [
+        "irresponsible (adj)",
+        "vô trách nhiệm"
+      ],
+      [
+        "dutiful (adj)",
+        "tận tụy"
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "section": "Part 4",
+    "ans": 2,
+    "stem": "The boy <u class=\"target-word\">does not resemble</u> his brother in any way.",
+    "viStem": "Cậu bé <u>không giống</u> anh trai mình ở bất kỳ điểm nào cả.",
+    "opts": [
+      "look after",
+      "take up",
+      "take after",
+      "look up"
+    ],
+    "viOpts": [
+      "chăm sóc",
+      "bắt đầu theo đuổi (sở thích)",
+      "giống (ai đó trong gia đình)",
+      "tra cứu, ngưỡng mộ"
+    ],
+    "exp": "Chú ý phần gạch chân bao gồm cả từ phủ định 'does not resemble' (= không giống ai) >< take after (= giống ai về ngoại hình/tính cách). (Bản gốc gõ 'dose not' -> đã sửa thành 'does not'.)",
+    "trap": "CỰC DỄ SAI nếu chỉ đọc chữ 'resemble' mà quên chữ 'not' cũng bị gạch chân! Nhớ phân biệt take after (giống) và look after (chăm sóc).",
+    "colloc": [
+      [
+        "take after sb",
+        "giống ai trong gia đình"
+      ],
+      [
+        "look after sb",
+        "chăm sóc ai"
+      ],
+      [
+        "take up a hobby",
+        "bắt đầu một sở thích"
+      ]
+    ],
+    "vocab": [
+      [
+        "resemble (v)",
+        "giống với"
+      ],
+      [
+        "take after (phr.v)",
+        "giống ai"
+      ],
+      [
+        "look up (phr.v)",
+        "tra cứu / ngưỡng mộ"
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "section": "Part 4",
+    "ans": 1,
+    "stem": "With her sophisticated tastes, the singer has become an <u class=\"target-word\">omnipresent</u> icon of style and beauty.",
+    "viStem": "Với gu thẩm mỹ tinh tế, nữ ca sĩ đã trở thành một biểu tượng phong cách và sắc đẹp <u>có mặt ở khắp mọi nơi</u>.",
+    "opts": [
+      "oblivious",
+      "unknown",
+      "ubiquitous",
+      "controversial"
+    ],
+    "viOpts": [
+      "không hay biết, lãng quên",
+      "vô danh, không ai biết đến",
+      "có mặt khắp nơi, phổ biến rộng",
+      "gây tranh cãi"
+    ],
+    "exp": "omnipresent (adj) = hiện diện ở khắp nơi, nổi tiếng rộng khắp (= ubiquitous) >< unknown = không ai biết đến, vô danh. (Bản gốc gõ 'sophiscated' -> đã chuẩn hóa 'sophisticated'.)",
+    "trap": "ubiquitous là đồng nghĩa với omnipresent; oblivious nghĩa là 'không nhận ra/lãng quên' chứ không phải trái nghĩa với có mặt khắp nơi.",
+    "colloc": [
+      [
+        "an icon of style and beauty",
+        "biểu tượng phong cách và sắc đẹp"
+      ]
+    ],
+    "vocab": [
+      [
+        "omnipresent (adj)",
+        "có mặt khắp nơi"
+      ],
+      [
+        "ubiquitous (adj)",
+        "phổ biến khắp nơi"
+      ],
+      [
+        "sophisticated (adj)",
+        "tinh tế, sành điệu"
+      ],
+      [
+        "oblivious (adj)",
+        "không hay biết"
+      ],
+      [
+        "controversial (adj)",
+        "gây tranh cãi"
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "section": "Part 5",
+    "ans": 0,
+    "stem": "This new magazine is known for its <u class=\"target-word\">comprehensive</u> coverage of news.",
+    "viStem": "Tạp chí mới này nổi tiếng với việc đưa tin <u>toàn diện và sâu rộng</u>.",
+    "opts": [
+      "superficial",
+      "inadequate",
+      "casual",
+      "indifferent"
+    ],
+    "viOpts": [
+      "hời hợt, nông cạn, bề nổi",
+      "không đầy đủ, thiếu thốn",
+      "bình thường, không trang trọng",
+      "thờ ơ, lãnh đạm"
+    ],
+    "exp": "comprehensive (adj) = toàn diện, bao quát, sâu sắc >< superficial (adj) = hời hợt, bề nổi, qua loa.",
+    "trap": "inadequate (không đủ) là bẫy khá gần, nhưng trong đề thi THPT Quốc gia chuẩn thì comprehensive (sâu rộng, toàn diện) đối lập trực tiếp với superficial (nông cạn, hời hợt).",
+    "colloc": [
+      [
+        "be known for sth",
+        "nổi tiếng vì"
+      ],
+      [
+        "comprehensive coverage",
+        "đưa tin toàn diện"
+      ]
+    ],
+    "vocab": [
+      [
+        "comprehensive (adj)",
+        "toàn diện"
+      ],
+      [
+        "superficial (adj)",
+        "hời hợt, bề nổi"
+      ],
+      [
+        "inadequate (adj)",
+        "không thỏa đáng/thiếu"
+      ],
+      [
+        "coverage (n)",
+        "việc đưa tin/phạm vi bao phủ"
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "section": "Part 5",
+    "ans": 1,
+    "stem": "A <u class=\"target-word\">pessimistic</u> person always sees things on the dark sides.",
+    "viStem": "Một người <u>bi quan</u> luôn nhìn mọi việc theo khía cạnh tiêu cực.",
+    "opts": [
+      "comfortable",
+      "sanguine",
+      "intelligent",
+      "difficult"
+    ],
+    "viOpts": [
+      "thoải mái",
+      "lạc quan, tin tưởng",
+      "thông minh",
+      "khó khăn"
+    ],
+    "exp": "pessimistic (adj) = bi quan >< sanguine (adj) = lạc quan, tràn đầy hy vọng (= optimistic).",
+    "trap": "sanguine là từ nâng cao (C1–C2) đồng nghĩa với optimistic; đừng nhầm với comfortable.",
+    "colloc": [
+      [
+        "see things on the dark/bright side",
+        "nhìn mọi việc theo hướng tiêu cực/tích cực"
+      ]
+    ],
+    "vocab": [
+      [
+        "pessimistic (adj)",
+        "bi quan"
+      ],
+      [
+        "sanguine (adj)",
+        "lạc quan, tin tưởng"
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "section": "Part 5",
+    "ans": 0,
+    "stem": "If any employee <u class=\"target-word\">knowingly</u> breaks the terms of this contract, he will be dismissed immediately.",
+    "viStem": "Nếu bất kỳ nhân viên nào <u>cố ý (biết rõ mà vẫn)</u> vi phạm các điều khoản của hợp đồng này, người đó sẽ bị sa thải ngay lập tức.",
+    "opts": [
+      "accidentally",
+      "instinctively",
+      "deliberately",
+      "coincidentally"
+    ],
+    "viOpts": [
+      "vô tình, tình cờ",
+      "theo bản năng",
+      "cố ý, có chủ đích",
+      "trùng hợp ngẫu nhiên"
+    ],
+    "exp": "knowingly (adv) = cố ý, nhận thức rõ khi làm (= deliberately) >< accidentally (adv) = vô tình, ngoài ý muốn.",
+    "trap": "deliberately là đồng nghĩa; coincidentally nghĩa là 'trùng hợp cùng lúc' chứ không trái nghĩa trực tiếp với cố ý như accidentally.",
+    "colloc": [
+      [
+        "break the terms of a contract",
+        "vi phạm điều khoản hợp đồng"
+      ]
+    ],
+    "vocab": [
+      [
+        "knowingly (adv)",
+        "cố ý"
+      ],
+      [
+        "accidentally (adv)",
+        "vô tình"
+      ],
+      [
+        "deliberately (adv)",
+        "cố tình"
+      ],
+      [
+        "dismiss (v)",
+        "sa thải"
+      ],
+      [
+        "coincidentally (adv)",
+        "một cách trùng hợp"
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "section": "Part 5",
+    "ans": 1,
+    "stem": "We have to <u class=\"target-word\">husband</u> our resources to make sure we make it through these hard times.",
+    "viStem": "Chúng ta phải <u>tiết kiệm / sử dụng dè sẻn</u> các nguồn lực để chắc chắn vượt qua giai đoạn khó khăn này.",
+    "opts": [
+      "spend",
+      "use up",
+      "marry",
+      "manage"
+    ],
+    "viOpts": [
+      "chi tiêu",
+      "dùng cạn kiệt, tiêu hết sạch",
+      "kết hôn",
+      "quản lý"
+    ],
+    "exp": "husband (v) = tiết kiệm, sử dụng thận trọng để giữ gìn nguồn lực >< use up (phr.v) = dùng hết sạch, làm cạn kiệt.",
+    "trap": "Cẩn thận 2 bẫy: marry (bẫy từ loại vì nhầm husband là danh từ 'chồng') và spend (chỉ tiêu dùng bình thường, không mạnh nghĩa đối lập như use up 'tiêu sạch/cạn kiệt').",
+    "colloc": [
+      [
+        "husband one's resources",
+        "sử dụng tiết kiệm nguồn lực"
+      ],
+      [
+        "make it through",
+        "vượt qua (khó khăn)"
+      ]
+    ],
+    "vocab": [
+      [
+        "husband (v)",
+        "tiết kiệm, gìn giữ"
+      ],
+      [
+        "use up (phr.v)",
+        "dùng hết sạch"
+      ],
+      [
+        "resource (n)",
+        "nguồn lực"
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "section": "Part 5",
+    "ans": 1,
+    "stem": "This puzzle is a <u class=\"target-word\">piece of cake</u>; I can do it with my eyes closed.",
+    "viStem": "Câu đố này thật là <u>dễ như ăn bánh</u>; tôi nhắm mắt cũng giải được.",
+    "opts": [
+      "quite understandable",
+      "very difficult",
+      "easy enough",
+      "rather boring"
+    ],
+    "viOpts": [
+      "khá dễ hiểu",
+      "rất khó",
+      "đủ dễ",
+      "khá nhàm chán"
+    ],
+    "exp": "a piece of cake (idiom) = rất dễ dàng >< very difficult = rất khó.",
+    "trap": "quite understandable và easy enough mang sắc thái đồng nghĩa với a piece of cake.",
+    "colloc": [
+      [
+        "a piece of cake",
+        "dễ như ăn bánh"
+      ],
+      [
+        "with one's eyes closed",
+        "nhắm mắt cũng làm được (rất dễ)"
+      ]
+    ],
+    "vocab": [
+      [
+        "puzzle (n)",
+        "câu đố/trò chơi xếp hình"
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "section": "Part 5",
+    "ans": 2,
+    "stem": "She came for Christmas <u class=\"target-word\">laden</u> with gifts for everyone.",
+    "viStem": "Cô ấy đến đón Giáng sinh <u>tay xách nách mang / chất đầy</u> quà cho mọi người.",
+    "opts": [
+      "later",
+      "provided",
+      "unloaded",
+      "lift"
+    ],
+    "viOpts": [
+      "muộn hơn",
+      "được cung cấp",
+      "không mang vác, đã dỡ bỏ hết hàng",
+      "nâng lên"
+    ],
+    "exp": "laden (with) (adj) = chất nặng, mang nặng (nhiều quà) >< unloaded = đã dỡ bỏ hết, trống không.",
+    "trap": "Đừng đọc nhầm laden gần giống later.",
+    "colloc": [
+      [
+        "be laden with sth",
+        "chất đầy/mang nặng cái gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "laden (adj)",
+        "chất đầy, trĩu nặng"
+      ],
+      [
+        "unloaded (adj)",
+        "được dỡ hàng/trống không"
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "section": "Part 5",
+    "ans": 1,
+    "stem": "In the Egyptian calendar, the first <u class=\"target-word\">practical</u> calendar created, the advent of Sirius in the morning sky before sunrise marked the beginning of the annual flooding of the Nile.",
+    "viStem": "Trong lịch Ai Cập – cuốn lịch <u>thiết thực / hữu ích</u> đầu tiên được tạo ra – sự xuất hiện của sao Thiên Lang trên bầu trời sáng sớm trước bình minh đánh dấu sự bắt đầu của mùa lũ thường niên trên sông Nile.",
+    "opts": [
+      "accurate",
+      "inefficient",
+      "functional",
+      "standard"
+    ],
+    "viOpts": [
+      "chính xác",
+      "kém hiệu quả, không hữu ích",
+      "thực dụng, có tính ứng dụng",
+      "tiêu chuẩn"
+    ],
+    "exp": "practical (adj) = thiết thực, hữu ích, hiệu quả khi áp dụng thực tế (= functional) >< inefficient (adj) = kém hiệu quả, không hữu dụng.",
+    "trap": "functional là từ gần nghĩa với practical; accurate và standard đều mang sắc thái tích cực/trung tính.",
+    "colloc": [
+      [
+        "mark the beginning of sth",
+        "đánh dấu sự bắt đầu của"
+      ]
+    ],
+    "vocab": [
+      [
+        "practical (adj)",
+        "thiết thực, ứng dụng tốt"
+      ],
+      [
+        "inefficient (adj)",
+        "kém hiệu quả"
+      ],
+      [
+        "advent (n)",
+        "sự xuất hiện, ra đời"
+      ],
+      [
+        "annual (adj)",
+        "hàng năm"
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "section": "Part 5",
+    "ans": 3,
+    "stem": "The year-end party was <u class=\"target-word\">out of this world</u>. We had never tasted such delicious food.",
+    "viStem": "Bữa tiệc tất niên thật <u>tuyệt vời / ngon hết sảy</u>. Chúng tôi chưa bao giờ được nếm những món ăn ngon đến thế.",
+    "opts": [
+      "enormous",
+      "terrific",
+      "strange",
+      "awful"
+    ],
+    "viOpts": [
+      "to lớn, khổng lồ",
+      "tuyệt vời",
+      "lạ lùng",
+      "tệ hại, kinh khủng"
+    ],
+    "exp": "out of this world (idiom) = tuyệt vời, xuất sắc (= terrific) >< awful = tệ hại, dở tệ.",
+    "trap": "Đừng nhầm terrific (tuyệt vời — đồng nghĩa) với terrible (kinh khủng); trong câu này đáp án trái nghĩa là awful.",
+    "colloc": [
+      [
+        "out of this world",
+        "tuyệt vời, xuất chúng"
+      ]
+    ],
+    "vocab": [
+      [
+        "year-end party (n)",
+        "tiệc tất niên"
+      ],
+      [
+        "terrific (adj)",
+        "tuyệt vời"
+      ],
+      [
+        "awful (adj)",
+        "tệ hại"
+      ],
+      [
+        "enormous (adj)",
+        "khổng lồ"
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "section": "Part 5",
+    "ans": 2,
+    "stem": "The police have concluded <u class=\"target-word\">tentatively</u> that the explosion was caused by a bomb.",
+    "viStem": "Cảnh sát đã kết luận một cách <u>tạm thời / dè dặt, chưa chắc chắn</u> rằng vụ nổ là do bom gây ra.",
+    "opts": [
+      "temporally",
+      "hesitantly",
+      "certainly",
+      "differently"
+    ],
+    "viOpts": [
+      "về mặt thời gian (tạm thời)",
+      "một cách do dự, ngần ngại",
+      "một cách chắc chắn, dứt khoát",
+      "một cách khác biệt"
+    ],
+    "exp": "tentatively (adv) = một cách dè dặt, tạm thời, chưa chắc chắn (= hesitantly) >< certainly (adv) = một cách chắc chắn, khẳng định.",
+    "trap": "hesitantly là đồng nghĩa với tentatively; còn temporally là 'về mặt thời gian' (khác cả temporarily).",
+    "colloc": [
+      [
+        "conclude tentatively",
+        "kết luận tạm thời/chưa chắc chắn"
+      ],
+      [
+        "be caused by sth",
+        "gây ra bởi"
+      ]
+    ],
+    "vocab": [
+      [
+        "tentatively (adv)",
+        "tạm thời, dè dặt"
+      ],
+      [
+        "certainly (adv)",
+        "chắc chắn"
+      ],
+      [
+        "hesitantly (adv)",
+        "do dự"
+      ],
+      [
+        "explosion (n)",
+        "vụ nổ"
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "section": "Part 5",
+    "ans": 0,
+    "stem": "At first, no one believed she was a pilot, but her documents <u class=\"target-word\">lent colour to</u> her statements.",
+    "viStem": "Lúc đầu không ai tin cô ấy là phi công, nhưng giấy tờ của cô ấy đã <u>làm tăng độ tin cậy / chứng minh cho</u> lời khẳng định của cô.",
+    "opts": [
+      "gave no proof of",
+      "got information from",
+      "borrowed colour from",
+      "provided evidence for"
+    ],
+    "viOpts": [
+      "không đưa ra bằng chứng nào cho",
+      "lấy thông tin từ",
+      "mượn màu sắc từ (dịch đen)",
+      "cung cấp bằng chứng cho"
+    ],
+    "exp": "lend colour to sth (idiom) = làm tăng tính thuyết phục/củng cố bằng chứng cho điều gì (= provide evidence for) >< give no proof of = không có bằng chứng gì chứng minh.",
+    "trap": "D (provided evidence for) là đồng nghĩa; C (borrowed colour from) là bẫy dịch nghĩa đen của từ 'colour'.",
+    "colloc": [
+      [
+        "lend colour to sth",
+        "củng cố bằng chứng, làm tăng độ tin cậy"
+      ],
+      [
+        "give no proof of sth",
+        "không chứng minh được gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "statement (n)",
+        "lời tuyên bố, khẳng định"
+      ],
+      [
+        "proof (n)",
+        "bằng chứng"
+      ],
+      [
+        "evidence (n)",
+        "chứng cứ"
+      ]
+    ]
+  }
+];
+      const TOTAL_Q = QUESTIONS.length;
+
+      /* ===== APP STATE ===== */
+      const state = {
+        mode: 'practice',           // Default: Practice Mode
+        view: 'focus',              // Default: Focus View
+        currentIdx: 0,
+        showingResults: false,
+        reviewWrongOnly: false,
+        bilingualGlobal: false,     // Default: HIDE
+        bilingualOpen: {},          // Per-question overrides { [qId]: true/false }
+        soundOn: true,
+        hlActive: false,
+        hlColor: 'yellow',
+        eraserOn: false,
+        timerLeft: TOTAL_SECONDS,
+        timerRunning: true,
+        timerInterval: null,
+        submittedAt: null,
+        timeSpentSec: 0,
+        vocabFilter: 'All',
+        vocab: loadVocab(),
+        ttsLang: 'en-US',
+        ttsRate: 1,
+        ttsSpeakingId: null,
+        ttsReadingAll: false,
+        questionHL: {},             // { [qId]: html }
+        modeState: {
+          test: { answers: {}, submitted: false },
+          practice: { answers: {}, revealed: {} }
+        }
+      };
+
+      const $ = id => document.getElementById(id);
+
+      /* ===== WEB AUDIO FEEDBACK ===== */
+      let audioCtx = null;
+      function playTone(type) {
+        if (!state.soundOn) return;
+        try {
+          if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.connect(gain); gain.connect(audioCtx.destination);
+          if (type === 'click') {
+            osc.type = 'sine'; osc.frequency.setValueAtTime(520, now);
+            gain.gain.setValueAtTime(0.04, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
+            osc.start(now); osc.stop(now + 0.055);
+          } else if (type === 'correct') {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(523.25, now); osc.frequency.setValueAtTime(659.25, now + 0.09);
+            gain.gain.setValueAtTime(0.08, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+            osc.start(now); osc.stop(now + 0.3);
+          } else if (type === 'wrong') {
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(220, now); osc.frequency.linearRampToValueAtTime(165, now + 0.16);
+            gain.gain.setValueAtTime(0.05, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+            osc.start(now); osc.stop(now + 0.25);
+          } else if (type === 'submit') {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(440, now);
+            osc.frequency.setValueAtTime(554.37, now + 0.1);
+            osc.frequency.setValueAtTime(659.25, now + 0.2);
+            gain.gain.setValueAtTime(0.09, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+            osc.start(now); osc.stop(now + 0.46);
+          }
+        } catch (e) {}
+      }
+
+      /* ===== UTILITIES ===== */
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+      function stripTags(html) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = html;
+        return tmp.textContent || tmp.innerText || '';
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = $('toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+      }
+
+      function openDialog({ title, message, showCancel = false, okText = 'Confirm' }) {
+        return new Promise(resolve => {
+          $('dialogTitle').textContent = title;
+          $('dialogMessage').textContent = message;
+          $('dialogCancelBtn').classList.toggle('hidden', !showCancel);
+          $('dialogOkBtn').textContent = okText;
+          const modal = $('dialogModal');
+          modal.classList.add('open');
+          const cleanup = val => {
+            modal.classList.remove('open');
+            $('dialogOkBtn').onclick = null;
+            $('dialogCancelBtn').onclick = null;
+            resolve(val);
+          };
+          $('dialogOkBtn').onclick = () => cleanup(true);
+          $('dialogCancelBtn').onclick = () => cleanup(false);
+        });
+      }
+
+      /* ===== VOCAB STORAGE ===== */
+      function loadVocab() {
+        try {
+          const raw = localStorage.getItem(VOCAB_STORAGE_KEY);
+          return raw ? JSON.parse(raw) : [];
+        } catch (e) { return []; }
+      }
+      function saveVocabStore() {
+        try { localStorage.setItem(VOCAB_STORAGE_KEY, JSON.stringify(state.vocab)); } catch (e) {}
+        renderHlToolbars();
+      }
+      function addVocabEntry({ word, cat = 'Word', meaning = '', context = '', qNum = null }) {
+        const clean = (word || '').trim();
+        if (!clean) return false;
+        if (state.vocab.some(v => v.word.toLowerCase() === clean.toLowerCase())) {
+          showToast(`Already saved: "${clean}"`);
+          return false;
+        }
+        state.vocab.unshift({
+          id: Date.now() + Math.random().toString(16).slice(2, 6),
+          word: clean, cat, meaning: meaning.trim(),
+          context: (context || '').trim(), qNum
+        });
+        saveVocabStore();
+        showToast(`Saved "${clean}" to Vocab Notebook`);
+        return true;
+      }
+
+      /* ===== TIMER ===== */
+      function formatTime(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+      }
+      function startTimer() {
+        stopTimer();
+        state.timerRunning = true;
+        $('timerToggleBtn').textContent = '❚❚';
+        state.timerInterval = setInterval(() => {
+          if (state.mode !== 'test' || state.modeState.test.submitted || !state.timerRunning) return;
+          state.timerLeft -= 1;
+          updateTimerUI();
+          if (state.timerLeft <= 0) {
+            state.timerLeft = 0; updateTimerUI(); submitTest(true);
+          }
+        }, 1000);
+      }
+      function stopTimer() {
+        if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval = null; }
+      }
+      function updateTimerUI() {
+        $('timerDisplay').textContent = formatTime(state.timerLeft);
+        $('timerPill').classList.toggle('warning', state.timerLeft <= 300 && !state.modeState.test.submitted);
+        $('timerPill').classList.toggle('hidden', state.mode !== 'test' || state.modeState.test.submitted);
+      }
+
+      /* ===== STATE HELPERS ===== */
+      function getCurStore() { return state.mode === 'test' ? state.modeState.test : state.modeState.practice; }
+      function isGradedView() { return state.mode === 'practice' || state.modeState.test.submitted; }
+      function isQuestionRevealed(qId) {
+        return state.mode === 'test' ? state.modeState.test.submitted : Boolean(state.modeState.practice.revealed[qId]);
+      }
+      function isBilingualAllowed() {
+        return state.mode === 'practice' || state.modeState.test.submitted;
+      }
+      function isQuestionBilingualOpen(qId) {
+        if (!isBilingualAllowed()) return false;
+        if (Object.prototype.hasOwnProperty.call(state.bilingualOpen, qId)) {
+          return Boolean(state.bilingualOpen[qId]);
+        }
+        return state.bilingualGlobal;
+      }
+      function getWrongOrSkippedIndices() {
+        const store = getCurStore();
+        return QUESTIONS
+          .map((q, idx) => ({ q, idx }))
+          .filter(({ q }) => {
+            if (state.mode === 'practice' && !state.modeState.practice.revealed[q.id]) return false;
+            return store.answers[q.id] !== q.ans;
+          })
+          .map(({ idx }) => idx);
+      }
+
+      function cacheCurrentQuestionHL() {
+        if (state.view !== 'focus') return;
+        const q = QUESTIONS[state.currentIdx];
+        const stemEl = document.querySelector('#questionPane .q-stem');
+        if (q && stemEl) state.questionHL[q.id] = stemEl.innerHTML;
+      }
+
+      /* ===== HIGHLIGHTER TOOLBARS ===== */
+      function renderHlToolbars() {
+        const count = state.vocab.length;
+        const html = `
+          <button class="hl-btn ${state.hlActive && !state.eraserOn ? 'active' : ''}" data-act="toggle-hl" title="Toggle Highlighter (H)">H</button>
+          ${HL_COLORS.map(c => `
+            <button class="swatch ${state.hlColor === c.key && !state.eraserOn ? 'active' : ''}"
+              style="background:${c.hex};" data-act="color" data-color="${c.key}" title="Highlight: ${c.label}"></button>
+          `).join('')}
+          <button class="hl-btn ${state.eraserOn ? 'active' : ''}" data-act="eraser" title="Eraser (click highlight to remove; double-click to clear)">⌫</button>
+          <div class="hl-divider"></div>
+          <button class="hl-btn" data-act="vocab" title="Save selection / Open Vocab Notebook (V)">
+            ★
+            ${count > 0 ? `<span class="vocab-badge">${count}</span>` : ''}
+          </button>
+        `;
+        $('focusHlBar').innerHTML = html;
+        $('paperHlBar').innerHTML = html;
+      }
+
+      /* ===== BILINGUAL CARD BUILDER ===== */
+      function buildBilingualHtml(q) {
+        return `
+          <div class="bi-card">
+            <div class="bi-label">🌐 Dịch song ngữ (VI)</div>
+            <div class="bi-stem">${q.viStem}</div>
+            <div class="bi-opts-grid">
+              ${q.viOpts.map((vt, i) => `<div class="bi-opt-item"><strong>${LETTERS[i]}.</strong>${escapeHtml(vt)}</div>`).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      /* ===== EXPLANATION CARD BUILDER ===== */
+      function buildExplanationHtml(q) {
+        const store = getCurStore();
+        const pick = store.answers[q.id];
+        const isWrong = pick !== undefined && pick !== q.ans;
+        const ansLetter = LETTERS[q.ans];
+        const ansText = q.opts[q.ans];
+        const headText = pick === undefined
+          ? `✓ Answer: ${ansLetter}. ${escapeHtml(ansText)}`
+          : (isWrong ? `✗ Incorrect — Correct Answer: ${ansLetter}. ${escapeHtml(ansText)}` : `✓ Correct — ${ansLetter}. ${escapeHtml(ansText)}`);
+
+        const collocHtml = (q.colloc && q.colloc.length) ? `
+          <div>
+            <div class="note-block-title">Collocations &amp; Structures</div>
+            <div class="chip-wrap">
+              ${q.colloc.map(([phrase, mean]) => {
+                const saved = state.vocab.some(v => v.word.toLowerCase() === phrase.toLowerCase());
+                return `<span class="note-chip colloc">
+                  <span><strong>${escapeHtml(phrase)}</strong> — ${escapeHtml(mean)}</span>
+                  <button class="chip-save-btn ${saved ? 'saved' : ''}" type="button" data-save-word="${escapeHtml(phrase)}" data-save-mean="${escapeHtml(mean)}" data-save-cat="Collocation" data-save-q="${q.id}" title="Save to Vocab Notebook">${saved ? '✓' : '+'}</button>
+                </span>`;
+              }).join('')}
+            </div>
+          </div>` : '';
+
+        const vocabHtml = (q.vocab && q.vocab.length) ? `
+          <div>
+            <div class="note-block-title">Key / Difficult Vocabulary</div>
+            <div class="chip-wrap">
+              ${q.vocab.map(([word, mean]) => {
+                const saved = state.vocab.some(v => v.word.toLowerCase() === word.toLowerCase());
+                return `<span class="note-chip vocab">
+                  <span><strong>${escapeHtml(word)}</strong> — ${escapeHtml(mean)}</span>
+                  <button class="chip-save-btn ${saved ? 'saved' : ''}" type="button" data-save-word="${escapeHtml(word)}" data-save-mean="${escapeHtml(mean)}" data-save-cat="Word" data-save-q="${q.id}" title="Save to Vocab Notebook">${saved ? '✓' : '+'}</button>
+                </span>`;
+              }).join('')}
+            </div>
+          </div>` : '';
+
+        return `
+          <div class="exp-card ${isWrong ? 'is-wrong' : ''}">
+            <div class="exp-head">${headText}</div>
+            <div class="exp-text">${escapeHtml(q.exp)}</div>
+            ${q.trap ? `<div class="trap-box"><span class="trap-badge">TRAP</span><span>${escapeHtml(q.trap)}</span></div>` : ''}
+            ${collocHtml}
+            ${vocabHtml}
+          </div>
+        `;
+      }
+
+      /* ===== RENDER STATUS BAR ===== */
+      function renderStatusBar() {
+        const curQ = QUESTIONS[state.currentIdx];
+        $('sectionTabs').innerHTML = SECTIONS.map(sec => `
+          <button type="button" class="sec-tab ${curQ.section === sec.key ? 'active' : ''}" data-sec="${sec.key}">${sec.label}</button>
+        `).join('');
+
+        const store = getCurStore();
+        const graded = isGradedView();
+        let answered = 0, correct = 0, wrong = 0;
+        QUESTIONS.forEach(q => {
+          const pick = store.answers[q.id];
+          if (pick !== undefined) {
+            answered++;
+            if (pick === q.ans) correct++;
+            else wrong++;
+          }
+        });
+        const skipped = TOTAL_Q - answered;
+
+        $('legendStrip').innerHTML = !graded
+          ? `<span class="legend-item"><span class="dot answered"></span>Answered: ${answered} / ${TOTAL_Q}</span>
+             <span class="legend-item"><span class="dot skipped"></span>Unanswered: ${skipped}</span>`
+          : `<span class="legend-item"><span class="dot correct"></span>Correct: ${correct}</span>
+             <span class="legend-item"><span class="dot wrong"></span>Wrong: ${wrong}</span>
+             <span class="legend-item"><span class="dot skipped"></span>Skipped: ${skipped}</span>`;
+
+        const wrongSet = new Set(getWrongOrSkippedIndices());
+        $('pillsGrid').innerHTML = QUESTIONS.map((q, idx) => {
+          const pick = store.answers[q.id];
+          const rev = isQuestionRevealed(q.id);
+          let cls = 'q-pill';
+          if (rev && pick !== undefined) cls += pick === q.ans ? ' correct' : ' wrong';
+          else if (pick !== undefined) cls += ' answered';
+          if (idx === state.currentIdx && !state.showingResults) cls += ' current';
+          if (state.reviewWrongOnly && !wrongSet.has(idx)) cls += ' dimmed';
+          return `<button type="button" class="${cls}" data-qidx="${idx}">${q.id}</button>`;
+        }).join('');
+
+        const wc = wrongSet.size;
+        const showRev = isGradedView() && wc > 0 && !state.showingResults;
+        $('reviewWrongBtn').classList.toggle('hidden', !showRev);
+        $('reviewWrongBtn').textContent = `Review Wrong (${wc})`;
+
+        if (state.reviewWrongOnly) {
+          const list = getWrongOrSkippedIndices();
+          const pos = Math.max(0, list.indexOf(state.currentIdx)) + 1;
+          $('reviewBanner').classList.remove('hidden');
+          $('reviewBannerText').textContent = `Wrong Review: ${pos} / ${list.length}`;
+        } else {
+          $('reviewBanner').classList.add('hidden');
+        }
+      }
+
+      /* ===== RENDER CONTROLS ===== */
+      function renderControls() {
+        $('modeTestBtn').classList.toggle('active', state.mode === 'test');
+        $('modePracticeBtn').classList.toggle('active', state.mode === 'practice');
+        $('viewFocusBtn').classList.toggle('active', state.view === 'focus');
+        $('viewPaperBtn').classList.toggle('active', state.view === 'paper');
+
+        const isTest = state.mode === 'test';
+        const submitted = state.modeState.test.submitted;
+        const biAllowed = isBilingualAllowed();
+
+        $('bilingualToggleBtn').classList.toggle('hidden', !biAllowed);
+        $('bilingualToggleBtn').classList.toggle('active', biAllowed && state.bilingualGlobal);
+        $('bilingualToggleBtn').textContent = state.bilingualGlobal ? '🌐 Bilingual: SHOW' : '🌐 Bilingual: HIDE';
+
+        $('studentInputs').classList.toggle('hidden', !isTest);
+        ['stuName', 'stuClass', 'stuId'].forEach(id => { $(id).disabled = submitted; });
+
+        const canSubmit = isTest && !submitted;
+        $('submitTestBtn').classList.toggle('hidden', !canSubmit);
+        $('submitBottomBtn').classList.toggle('hidden', !canSubmit);
+        $('omrFooter').classList.toggle('hidden', !canSubmit);
+        $('resultsSummaryBtn').classList.toggle('hidden', !(isTest && submitted));
+        $('exportPdfBtn').classList.toggle('hidden', !(isTest && submitted));
+        $('answerKeyPdfBtn').classList.toggle('hidden', isTest);
+        $('showAnsBtn').classList.toggle('hidden', isTest || state.view !== 'focus');
+
+        updateTimerUI();
+      }
+
+      /* ===== RENDER FOCUS VIEW ===== */
+      function renderFocusView() {
+        const q = QUESTIONS[state.currentIdx];
+        const sec = SECTIONS.find(s => s.key === q.section);
+        const store = getCurStore();
+        const pick = store.answers[q.id];
+        const rev = isQuestionRevealed(q.id);
+        const locked = state.mode === 'test' && state.modeState.test.submitted;
+        const biAllowed = isBilingualAllowed();
+        const showBi = isQuestionBilingualOpen(q.id);
+        const maxOptLen = Math.max(...q.opts.map(o => o.length));
+        const twoCol = maxOptLen <= 34;
+
+        const optsHtml = q.opts.map((opt, oi) => {
+          let cls = 'opt-btn';
+          if (rev) {
+            if (oi === q.ans) cls += ' correct';
+            else if (pick === oi && oi !== q.ans) cls += ' wrong';
+          } else if (pick === oi) {
+            cls += ' selected';
+          }
+          return `
+            <button type="button" class="${cls}" data-opt="${oi}" ${locked ? 'disabled' : ''}>
+              <span class="opt-key">${LETTERS[oi]}</span>
+              <span class="opt-content">
+                <span>${escapeHtml(opt)}</span>
+                ${showBi ? `<span class="opt-vi-sub">${escapeHtml(q.viOpts[oi])}</span>` : ''}
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        $('questionPane').innerHTML = `
+          <div class="q-rubric-strip">
+            <span>${EXAM_RUBRIC}</span>
+            <strong>${BRAND.copyright}</strong>
+          </div>
+          <div class="q-meta">
+            <div class="q-meta-left">
+              <span class="q-badge">Question ${q.id} / ${TOTAL_Q}</span>
+              <span class="q-sec-label">${sec.full}</span>
+            </div>
+            <div class="q-meta-right">
+              ${biAllowed ? `<button type="button" class="q-vi-btn ${showBi ? 'active' : ''}" data-toggle-qvi="${q.id}" title="Toggle Vietnamese translation for this question (T)">🌐 ${showBi ? 'VI: SHOW' : 'VI: HIDE'}</button>` : ''}
+            </div>
+          </div>
+          <div class="q-stem">${state.questionHL[q.id] || q.stem}</div>
+          ${showBi ? buildBilingualHtml(q) : ''}
+          <div class="options-list ${twoCol ? 'two-col' : ''}">${optsHtml}</div>
+          ${rev ? buildExplanationHtml(q) : ''}
+        `;
+
+        $('prevBtn').disabled = state.currentIdx === 0 && !state.reviewWrongOnly;
+        $('nextBtn').disabled = state.currentIdx === TOTAL_Q - 1 && !state.reviewWrongOnly;
+        $('bottomNav').classList.remove('hidden');
+      }
+
+      /* ===== RENDER FULL PAPER VIEW ===== */
+      function renderPaperView() {
+        const store = getCurStore();
+        const locked = state.mode === 'test' && state.modeState.test.submitted;
+        const biAllowed = isBilingualAllowed();
+        const sName = $('stuName').value.trim() || '________________________';
+        const sClass = $('stuClass').value.trim() || '________';
+        const sId = $('stuId').value.trim() || '____________';
+
+        let answeredCount = 0;
+        QUESTIONS.forEach(q => { if (store.answers[q.id] !== undefined) answeredCount++; });
+        $('omrCount').textContent = `${answeredCount}/${TOTAL_Q}`;
+
+        const wmSpans = Array.from({ length: 14 }, () => `<span>${escapeHtml(BRAND.watermark)}</span>`).join('');
+
+        const sectionsHtml = SECTIONS.map(sec => {
+          const qs = QUESTIONS.filter(q => q.section === sec.key);
+          const qsHtml = qs.map(q => {
+            const pick = store.answers[q.id];
+            const rev = isQuestionRevealed(q.id);
+            const showBi = isQuestionBilingualOpen(q.id);
+            const maxLen = Math.max(...q.opts.map(o => o.length));
+            const oneCol = maxLen > 42;
+            const optsHtml = q.opts.map((opt, oi) => {
+              let cls = 'paper-opt';
+              if (rev) {
+                if (oi === q.ans) cls += ' correct';
+                else if (pick === oi && oi !== q.ans) cls += ' wrong';
+              } else if (pick === oi) cls += ' selected';
+              return `<button type="button" class="${cls}" data-pq="${q.id}" data-popt="${oi}" ${locked ? 'disabled' : ''}>
+                <strong>${LETTERS[oi]}.</strong>
+                <span>${escapeHtml(opt)}${showBi ? `<br><em style="font-size:11.5px;color:var(--ink-muted);">${escapeHtml(q.viOpts[oi])}</em>` : ''}</span>
+              </button>`;
+            }).join('');
+            return `
+              <div class="paper-q ${QUESTIONS[state.currentIdx].id === q.id ? 'active-q' : ''}" id="paper-q-${q.id}">
+                <div class="paper-q-top">
+                  <div class="paper-q-stem"><strong class="qnum">Question ${q.id}.</strong> ${state.questionHL[q.id] || q.stem}</div>
+                  ${biAllowed ? `<button type="button" class="q-vi-btn ${showBi ? 'active' : ''}" data-toggle-qvi="${q.id}">${showBi ? 'VI: SHOW' : 'VI: HIDE'}</button>` : ''}
+                </div>
+                ${showBi ? `<div style="margin-bottom:8px;">${buildBilingualHtml(q)}</div>` : ''}
+                <div class="paper-opts ${oneCol ? 'one-col' : ''}">${optsHtml}</div>
+                ${rev ? `<div style="margin-top:8px;">${buildExplanationHtml(q)}</div>` : ''}
+              </div>
+            `;
+          }).join('');
+          return `<section class="paper-section"><div class="paper-sec-head">${sec.full}</div>${qsHtml}</section>`;
+        }).join('');
+
+        $('paperSheet').innerHTML = `
+          <div class="paper-watermark" aria-hidden="true">${wmSpans}</div>
+          <div class="paper-content-inner">
+            <div class="paper-header">
+              <div class="paper-header-top">
+                <div>
+                  <strong>${escapeHtml(BRAND.name)}</strong>
+                  <span>${escapeHtml(BRAND.copyright)}</span>
+                </div>
+                <div>
+                  <strong>BÀI TẬP TỪ TRÁI NGHĨA — LUYỆN THI THPT QUỐC GIA</strong>
+                  <span>Time allowed: ${TOTAL_MINUTES} minutes (${TOTAL_Q} multiple-choice questions)</span><br/>
+                  <span class="paper-code-badge">MÃ ĐỀ: 003</span>
+                </div>
+              </div>
+              <div class="paper-student-row">
+                <span><strong>Họ tên:</strong> ${escapeHtml(sName)}</span>
+                <span><strong>Lớp:</strong> ${escapeHtml(sClass)}</span>
+                <span><strong>SBD:</strong> ${escapeHtml(sId)}</span>
+              </div>
+            </div>
+            <div class="paper-rubric">${EXAM_RUBRIC}</div>
+            ${sectionsHtml}
+            <div class="paper-end">--- THE END · ${escapeHtml(BRAND.copyright)} ---</div>
+          </div>
+        `;
+
+        $('omrBody').innerHTML = QUESTIONS.map(q => {
+          const pick = store.answers[q.id];
+          const rev = isQuestionRevealed(q.id);
+          const bubbles = LETTERS.map((ltr, oi) => {
+            let cls = 'omr-bubble';
+            if (rev) {
+              if (oi === q.ans) cls += ' correct';
+              else if (pick === oi && oi !== q.ans) cls += ' wrong';
+            } else if (pick === oi) cls += ' selected';
+            return `<button type="button" class="${cls}" data-omrq="${q.id}" data-omropt="${oi}" ${locked ? 'disabled' : ''}>${ltr}</button>`;
+          }).join('');
+          return `<div class="omr-row ${QUESTIONS[state.currentIdx].id === q.id ? 'active-q' : ''}" data-omrjump="${q.id}"><span class="omr-num">${q.id}.</span>${bubbles}</div>`;
+        }).join('');
+
+        $('bottomNav').classList.add('hidden');
+      }
+
+      /* ===== RENDER RESULTS DASHBOARD ===== */
+      function renderResults() {
+        const answers = state.modeState.test.answers;
+        let correct = 0, wrong = 0, skipped = 0;
+        QUESTIONS.forEach(q => {
+          const p = answers[q.id];
+          if (p === undefined) skipped++;
+          else if (p === q.ans) correct++;
+          else wrong++;
+        });
+        const score10 = (correct / TOTAL_Q) * 10;
+        const circ = 339.29;
+        const offset = circ * (1 - correct / TOTAL_Q);
+
+        $('donutArc').setAttribute('stroke-dashoffset', offset.toFixed(2));
+        $('donutArc').setAttribute('stroke', score10 >= 8 ? '#1F6E43' : score10 >= 5 ? '#D4A017' : '#9E2434');
+        $('donutScore').textContent = score10.toFixed(2);
+        const stuLabel = $('stuName').value.trim();
+        const clsLabel = $('stuClass').value.trim();
+        const whoPart = stuLabel ? `${stuLabel}${clsLabel ? ` (${clsLabel})` : ''} · ` : '';
+        $('resultMetaText').textContent = `${whoPart}Time spent: ${formatTime(state.timeSpentSec)} / ${TOTAL_MINUTES}:00 · ${correct}/${TOTAL_Q} correct · ${score10.toFixed(2)} / 10.00`;
+
+        $('resultStatsList').innerHTML = `
+          <div class="stat-row" style="color:var(--good);"><span class="dot correct"></span>Correct: ${correct} / ${TOTAL_Q}</div>
+          <div class="stat-row" style="color:var(--bad);"><span class="dot wrong"></span>Incorrect: ${wrong}</div>
+          <div class="stat-row" style="color:var(--ink-muted);"><span class="dot skipped"></span>Skipped: ${skipped}</div>
+        `;
+
+        const wrongTotal = wrong + skipped;
+        $('resReviewWrongBtn').textContent = `Review Wrong (${wrongTotal})`;
+        $('resReviewWrongBtn').disabled = wrongTotal === 0;
+
+        $('breakdownBody').innerHTML = SECTIONS.map(sec => {
+          const qs = QUESTIONS.filter(q => q.section === sec.key);
+          let c = 0, w = 0, s = 0;
+          qs.forEach(q => {
+            const p = answers[q.id];
+            if (p === undefined) s++;
+            else if (p === q.ans) c++;
+            else w++;
+          });
+          const acc = Math.round((c / qs.length) * 100);
+          return `
+            <tr>
+              <td>${sec.label}</td>
+              <td>${qs.length}</td>
+              <td style="color:var(--good);font-weight:700;">${c}</td>
+              <td style="color:var(--bad);font-weight:700;">${w}</td>
+              <td style="color:var(--ink-muted);">${s}</td>
+              <td><strong>${acc}%</strong></td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      /* ===== MAIN RENDER ===== */
+      function renderAll() {
+        renderControls();
+        renderStatusBar();
+        renderHlToolbars();
+
+        if (state.showingResults && state.mode === 'test' && state.modeState.test.submitted) {
+          $('resultsView').classList.remove('hidden');
+          $('focusView').classList.add('hidden');
+          $('paperView').classList.add('hidden');
+          $('bottomNav').classList.add('hidden');
+          renderResults();
+          return;
+        }
+
+        $('resultsView').classList.add('hidden');
+        if (state.view === 'focus') {
+          $('focusView').classList.remove('hidden');
+          $('paperView').classList.add('hidden');
+          renderFocusView();
+        } else {
+          $('focusView').classList.add('hidden');
+          $('paperView').classList.remove('hidden');
+          renderPaperView();
+        }
+      }
+
+      /* ===== INTERACTIONS ===== */
+      function selectOption(qId, optIdx) {
+        if (state.mode === 'test' && state.modeState.test.submitted) return;
+        const q = QUESTIONS.find(x => x.id === qId);
+        if (!q) return;
+
+        if (state.mode === 'test') {
+          state.modeState.test.answers[qId] = optIdx;
+          playTone('click');
+        } else {
+          state.modeState.practice.answers[qId] = optIdx;
+          state.modeState.practice.revealed[qId] = true;
+          playTone(optIdx === q.ans ? 'correct' : 'wrong');
+        }
+        renderStatusBar();
+        if (state.view === 'focus') renderFocusView();
+        else renderPaperView();
+      }
+
+      async function submitTest(auto = false) {
+        if (state.modeState.test.submitted) return;
+        const answered = Object.keys(state.modeState.test.answers).length;
+        const unanswered = TOTAL_Q - answered;
+        if (!auto) {
+          const ok = await openDialog({
+            title: 'Submit Test Now?',
+            message: `You have answered ${answered} / ${TOTAL_Q} questions (${unanswered} unanswered). You can submit at any time — unanswered items will be counted as skipped, and your answers will be locked and graded.`,
+            showCancel: true,
+            okText: 'Submit Now'
+          });
+          if (!ok) return;
+        }
+        stopTimer();
+        state.modeState.test.submitted = true;
+        state.timeSpentSec = TOTAL_SECONDS - state.timerLeft;
+        state.submittedAt = new Date().toLocaleString();
+        state.showingResults = true;
+        playTone('submit');
+        showToast(auto ? 'Time is up! Test submitted automatically.' : 'Test submitted successfully.');
+        renderAll();
+      }
+
+      function goToQuestion(idx) {
+        cacheCurrentQuestionHL();
+        state.showingResults = false;
+        state.currentIdx = Math.max(0, Math.min(TOTAL_Q - 1, idx));
+        renderAll();
+        if (state.view === 'paper') {
+          const el = document.getElementById(`paper-q-${QUESTIONS[state.currentIdx].id}`);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+
+      function stepQuestion(dir) {
+        if (state.reviewWrongOnly) {
+          const list = getWrongOrSkippedIndices();
+          if (!list.length) return;
+          const pos = list.indexOf(state.currentIdx);
+          goToQuestion(list[(pos + dir + list.length) % list.length]);
+        } else {
+          goToQuestion(state.currentIdx + dir);
+        }
+      }
+
+      function toggleGlobalBilingual() {
+        if (!isBilingualAllowed()) {
+          showToast('Bilingual translation is locked during an active Test.');
+          return;
+        }
+        state.bilingualGlobal = !state.bilingualGlobal;
+        state.bilingualOpen = {};
+        renderAll();
+        showToast(state.bilingualGlobal ? 'Bilingual VI translation: SHOW' : 'Bilingual VI translation: HIDE');
+      }
+
+      function toggleSingleBilingual(qId) {
+        if (!isBilingualAllowed()) return;
+        const cur = isQuestionBilingualOpen(qId);
+        state.bilingualOpen[qId] = !cur;
+        if (state.view === 'focus') renderFocusView();
+        else renderPaperView();
+      }
+
+      /* ===== HIGHLIGHTER & TOOLTIP ===== */
+      function applyHighlight(colorKey) {
+        const sel = window.getSelection();
+        if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+        const range = sel.getRangeAt(0);
+        const container = range.commonAncestorContainer.nodeType === 1
+          ? range.commonAncestorContainer : range.commonAncestorContainer.parentElement;
+        if (!container || (!container.closest('#questionPane') && !container.closest('#paperSheet'))) return;
+        const mark = document.createElement('mark');
+        mark.className = 'user-hl';
+        mark.setAttribute('data-color', colorKey);
+        try {
+          range.surroundContents(mark);
+        } catch (e) {
+          const frag = range.extractContents();
+          mark.appendChild(frag);
+          range.insertNode(mark);
+        }
+        sel.removeAllRanges();
+        cacheCurrentQuestionHL();
+        hideSelectionTooltip();
+      }
+      function hideSelectionTooltip() { $('selectionTooltip').classList.remove('show'); }
+      function checkSelectionForTooltip(ev) {
+        if (ev && (ev.target.closest('#selectionTooltip') || ev.target.closest('.hl-pill-bar') || ev.target.closest('.modal-card'))) return;
+        const sel = window.getSelection();
+        const text = sel ? sel.toString().trim() : '';
+        if (!text || text.length > 140) { hideSelectionTooltip(); return; }
+        if (state.hlActive && !state.eraserOn) { applyHighlight(state.hlColor); return; }
+        const rect = sel.getRangeAt(0).getBoundingClientRect();
+        if (!rect.width && !rect.height) { hideSelectionTooltip(); return; }
+        const tip = $('selectionTooltip');
+        tip.style.left = `${Math.min(window.innerWidth - 110, Math.max(110, rect.left + rect.width / 2))}px`;
+        tip.style.top = `${Math.max(54, rect.top - 8)}px`;
+        tip.classList.add('show');
+      }
+
+      /* ===== WEB SPEECH API TTS ===== */
+      const TTS_SUPPORTED = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
+      const SPEAKER_ICON = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>';
+      const STOP_ICON = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"></rect></svg>';
+      let ttsRunToken = 0;
+      let ttsQueueTimer = null;
+
+      function loadTtsPrefs() {
+        try {
+          const prefs = JSON.parse(localStorage.getItem(TTS_PREFS_KEY) || 'null');
+          if (!prefs) return;
+          if (prefs.lang === 'en-US' || prefs.lang === 'en-GB') state.ttsLang = prefs.lang;
+          if (Number(prefs.rate) === 0.75 || Number(prefs.rate) === 1) state.ttsRate = Number(prefs.rate);
+        } catch (e) {}
+      }
+      function saveTtsPrefs() {
+        try { localStorage.setItem(TTS_PREFS_KEY, JSON.stringify({ lang: state.ttsLang, rate: state.ttsRate })); } catch (e) {}
+      }
+      function getFilteredVocab() {
+        return state.vocabFilter === 'All' ? state.vocab : state.vocab.filter(v => v.cat === state.vocabFilter);
+      }
+      function cleanForSpeech(text) {
+        return String(text || '')
+          .replace(/\s*\([^)]*\)/g, '')
+          .replace(/\bsth\b/gi, 'something')
+          .replace(/\bsb\b/gi, 'somebody')
+          .replace(/\s*(\.\.\.|…)\s*/g, ', ')
+          .replace(/\s*\/\s*/g, ' or ')
+          .replace(/[,;]\s*[,;]+/g, ', ')
+          .replace(/^[,;\s]+|[,;\s]+$/g, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+      function pickPreferredVoice(lang) {
+        if (!TTS_SUPPORTED) return null;
+        const voices = window.speechSynthesis.getVoices() || [];
+        if (!voices.length) return null;
+        const target = lang.toLowerCase();
+        const preferredNames = target === 'en-gb'
+          ? ['Google UK English Female', 'Serena', 'Kate', 'Sonia', 'Libby', 'Martha', 'Google UK English Male', 'Daniel']
+          : ['Google US English', 'Samantha', 'Aria', 'Jenny', 'Ava', 'Microsoft Zira', 'Alex', 'Microsoft David'];
+        const exact = voices.filter(v => (v.lang || '').toLowerCase().replace('_', '-') === target);
+        for (const name of preferredNames) {
+          const hit = exact.find(v => (v.name || '').toLowerCase().includes(name.toLowerCase()));
+          if (hit) return hit;
+        }
+        if (exact.length) return exact[0];
+        return voices.find(v => (v.lang || '').toLowerCase().startsWith(target.slice(0, 2))) || null;
+      }
+      function updateTtsUI() {
+        const usBtn = $('ttsUsBtn'), ukBtn = $('ttsUkBtn'), normBtn = $('ttsNormalBtn'), slowBtn = $('ttsSlowBtn'), readAllBtn = $('vReadAllBtn');
+        if (usBtn) usBtn.classList.toggle('active', state.ttsLang === 'en-US');
+        if (ukBtn) ukBtn.classList.toggle('active', state.ttsLang === 'en-GB');
+        if (normBtn) normBtn.classList.toggle('active', state.ttsRate === 1);
+        if (slowBtn) slowBtn.classList.toggle('active', state.ttsRate === 0.75);
+        if (readAllBtn) {
+          const hasItems = getFilteredVocab().length > 0;
+          readAllBtn.classList.toggle('playing', state.ttsReadingAll);
+          readAllBtn.disabled = !TTS_SUPPORTED || (!hasItems && !state.ttsReadingAll);
+          readAllBtn.innerHTML = state.ttsReadingAll ? `${STOP_ICON}<span>Stop</span>` : `${SPEAKER_ICON}<span>Read All</span>`;
+        }
+        document.querySelectorAll('#vocabList .vocab-item').forEach(card => {
+          card.classList.toggle('speaking', Boolean(state.ttsSpeakingId && card.dataset.vid === state.ttsSpeakingId));
+        });
+        document.querySelectorAll('#vocabList .vocab-speak-btn').forEach(btn => {
+          const isActive = state.ttsSpeakingId && btn.dataset.vspeak === state.ttsSpeakingId;
+          btn.classList.toggle('speaking', Boolean(isActive));
+          btn.innerHTML = isActive ? STOP_ICON : SPEAKER_ICON;
+        });
+      }
+      function stopSpeech() {
+        ttsRunToken += 1;
+        if (ttsQueueTimer) { clearTimeout(ttsQueueTimer); ttsQueueTimer = null; }
+        if (TTS_SUPPORTED) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+        state.ttsSpeakingId = null;
+        state.ttsReadingAll = false;
+        updateTtsUI();
+      }
+      function buildUtterance(text) {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = state.ttsLang;
+        utter.rate = state.ttsRate;
+        const voice = pickPreferredVoice(state.ttsLang);
+        if (voice) utter.voice = voice;
+        return utter;
+      }
+      function speakSingleVocab(id) {
+        if (!TTS_SUPPORTED) { showToast('Browser does not support TTS. Open in Chrome or Safari.'); return; }
+        if (state.ttsSpeakingId === id && !state.ttsReadingAll) { stopSpeech(); return; }
+        const item = state.vocab.find(v => v.id === id);
+        if (!item) return;
+        const spoken = cleanForSpeech(item.word);
+        if (!spoken) return;
+        stopSpeech();
+        const myToken = ttsRunToken;
+        state.ttsSpeakingId = id;
+        updateTtsUI();
+        const utter = buildUtterance(spoken);
+        utter.onend = () => { if (myToken !== ttsRunToken) return; state.ttsSpeakingId = null; updateTtsUI(); };
+        utter.onerror = () => { if (myToken !== ttsRunToken) return; state.ttsSpeakingId = null; updateTtsUI(); showToast('Audio playback failed. Try Chrome or Safari.'); };
+        try {
+          if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+          window.speechSynthesis.speak(utter);
+        } catch (e) { if (myToken === ttsRunToken) stopSpeech(); }
+      }
+      function readAllVocab() {
+        if (!TTS_SUPPORTED) { showToast('Browser does not support TTS. Open in Chrome or Safari.'); return; }
+        if (state.ttsReadingAll) { stopSpeech(); return; }
+        const queue = getFilteredVocab().map(v => ({ id: v.id, text: cleanForSpeech(v.word) })).filter(x => x.text.length > 0);
+        if (!queue.length) { showToast('No saved words in this category.'); return; }
+        stopSpeech();
+        const myToken = ttsRunToken;
+        state.ttsReadingAll = true;
+        let idx = 0;
+        const playNext = () => {
+          if (myToken !== ttsRunToken) return;
+          if (idx >= queue.length) {
+            state.ttsReadingAll = false; state.ttsSpeakingId = null; updateTtsUI();
+            showToast('Finished reading vocabulary list.'); return;
+          }
+          const entry = queue[idx++];
+          state.ttsSpeakingId = entry.id;
+          updateTtsUI();
+          const safeId = (window.CSS && CSS.escape) ? CSS.escape(String(entry.id)) : String(entry.id).replace(/"/g, '\\"');
+          const activeCard = document.querySelector(`#vocabList .vocab-item[data-vid="${safeId}"]`);
+          if (activeCard) activeCard.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          const utter = buildUtterance(entry.text);
+          const advance = () => { if (myToken === ttsRunToken) ttsQueueTimer = setTimeout(playNext, 500); };
+          utter.onend = advance;
+          utter.onerror = ev => { if (myToken !== ttsRunToken || (ev && (ev.error === 'canceled' || ev.error === 'interrupted'))) return; advance(); };
+          try {
+            if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+            window.speechSynthesis.speak(utter);
+          } catch (e) { stopSpeech(); }
+        };
+        playNext();
+      }
+      if (TTS_SUPPORTED && typeof window.speechSynthesis.addEventListener === 'function') {
+        window.speechSynthesis.addEventListener('voiceschanged', () => window.speechSynthesis.getVoices());
+      }
+
+      /* ===== VOCAB MODAL ===== */
+      function openVocabModal(prefillWord = '', prefillContext = '') {
+        $('vWordInput').value = prefillWord;
+        $('vMeaningInput').value = '';
+        $('vocabModal').dataset.context = prefillContext;
+        renderVocabModal();
+        $('vocabModal').classList.add('open');
+        if (prefillWord) $('vMeaningInput').focus();
+        else $('vWordInput').focus();
+      }
+      function renderVocabModal() {
+        const cats = ['All', 'Word', 'Collocation', 'Structure', 'Phrasal Verb'];
+        $('vocabFilterTabs').innerHTML = cats.map(c => {
+          const cnt = c === 'All' ? state.vocab.length : state.vocab.filter(v => v.cat === c).length;
+          return `<button type="button" class="sec-tab ${state.vocabFilter === c ? 'active' : ''}" data-vcat="${c}">${c} (${cnt})</button>`;
+        }).join('');
+        const filtered = getFilteredVocab();
+        if (!filtered.length) {
+          $('vocabList').innerHTML = `<div style="text-align:center;color:var(--ink-muted);font-size:13px;padding:20px;">No saved vocabulary yet. Select text in any question or click <strong>+</strong> on explanation chips to save.</div>`;
+          updateTtsUI(); return;
+        }
+        $('vocabList').innerHTML = filtered.map(v => `
+          <div class="vocab-item" data-vid="${escapeHtml(v.id)}">
+            <div class="vocab-item-top">
+              <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">
+                <button class="vocab-speak-btn" type="button" data-vspeak="${escapeHtml(v.id)}" title="Listen">${SPEAKER_ICON}</button>
+                <span class="vocab-word">${escapeHtml(v.word)}</span>
+                <span class="vocab-tag">${escapeHtml(v.cat)}</span>
+                ${v.qNum ? `<span class="vocab-tag">Q${v.qNum}</span>` : ''}
+              </div>
+              <button class="btn btn-burgundy" style="padding:3px 9px;font-size:11px;" type="button" data-vdel="${escapeHtml(v.id)}">Delete</button>
+            </div>
+            ${v.context ? `<div class="vocab-context">"${escapeHtml(v.context)}"</div>` : ''}
+            <input class="vocab-meaning-input" type="text" value="${escapeHtml(v.meaning)}" placeholder="Add Vietnamese meaning / note..." data-vmean="${escapeHtml(v.id)}" />
+          </div>
+        `).join('');
+        updateTtsUI();
+      }
+
+      function downloadFile(filename, content, mime) {
+        const blob = new Blob([content], { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = filename;
+        document.body.appendChild(a); a.click(); a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      function printWithTitle(suggestedTitle) {
+        const prevTitle = document.title;
+        let restored = false;
+        const restore = () => {
+          if (restored) return;
+          restored = true; document.title = prevTitle;
+          window.removeEventListener('afterprint', restore);
+        };
+        document.title = suggestedTitle;
+        window.addEventListener('afterprint', restore);
+        window.print();
+        setTimeout(restore, 1500);
+      }
+
+      /* ===== A4 PDF EXPORTS WITH BRAND COPYRIGHT & WATERMARK ===== */
+      async function printVocabPdf() {
+        stopSpeech();
+        if (!state.vocab.length) {
+          await openDialog({ title: 'No Saved Vocabulary', message: 'Your Vocabulary Notebook is empty. Save words first before exporting PDF.', okText: 'OK' });
+          return;
+        }
+        const area = $('printArea');
+        const sName = $('stuName').value.trim();
+        const sClass = $('stuClass').value.trim();
+        const studentLine = (sName || sClass) ? `Student: <strong>${escapeHtml(sName || 'Student')}</strong>${sClass ? ` · Class: ${escapeHtml(sClass)}` : ''}<br/>` : '';
+        const counts = { Word: 0, Collocation: 0, Structure: 0, 'Phrasal Verb': 0 };
+        state.vocab.forEach(v => { counts[v.cat] = (counts[v.cat] || 0) + 1; });
+        const summaryPills = Object.entries(counts).filter(([, n]) => n > 0)
+          .map(([cat, n]) => `<span class="pr-vocab-pill">${escapeHtml(cat)}: ${n}</span>`).join('');
+        const rowsHtml = state.vocab.map((v, idx) => `
+          <tr>
+            <td style="text-align:center;font-weight:700;width:30px;">${idx + 1}</td>
+            <td style="width:32%;"><div class="pr-vocab-word">${escapeHtml(v.word)}</div>${v.context ? `<div class="pr-vocab-ctx">"${escapeHtml(v.context)}"</div>` : ''}</td>
+            <td style="width:94px;"><span class="pr-vocab-cat">${escapeHtml(v.cat)}</span></td>
+            <td style="text-align:center;width:44px;font-weight:600;">${v.qNum ? `Q${v.qNum}` : '—'}</td>
+            <td>${v.meaning ? escapeHtml(v.meaning) : '<span class="pr-vocab-blank"></span>'}</td>
+          </tr>`).join('');
+        area.innerHTML = `
+          <div class="pr-watermark">${escapeHtml(BRAND.watermark)}</div>
+          <div class="pr-inner">
+            <div class="pr-header">
+              <div><div class="pr-meta">${escapeHtml(BRAND.copyright)}</div><h1>VOCABULARY NOTEBOOK — ANTONYMS (CODE 003)</h1></div>
+              <div class="pr-meta" style="text-align:right;">${studentLine}Total saved: <strong>${state.vocab.length}</strong><br/>Exported: ${escapeHtml(new Date().toLocaleString())}</div>
+            </div>
+            <div class="pr-vocab-summary"><span class="pr-vocab-pill">All Entries: ${state.vocab.length}</span>${summaryPills}</div>
+            <table class="pr-vocab-table">
+              <thead><tr><th style="text-align:center;width:30px;">#</th><th style="width:32%;">Word / Phrase</th><th style="width:94px;">Type</th><th style="text-align:center;width:44px;">Q#</th><th>Vietnamese Meaning / Note</th></tr></thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+            <div class="pr-footer">${escapeHtml(BRAND.copyright)} · ${escapeHtml(BRAND.examTitle)}</div>
+          </div>`;
+        printWithTitle('THPTQG_Antonyms_Ma003_Vocab_Notebook');
+      }
+
+      function printReport(type) {
+        const area = $('printArea');
+        const isSubmission = type === 'submission';
+        const sName = $('stuName').value.trim() || 'Student';
+        const sClass = $('stuClass').value.trim() || '-';
+        const sId = $('stuId').value.trim() || '-';
+        const answers = state.modeState.test.answers;
+
+        let headerMeta = '', summaryBlock = '';
+        if (isSubmission) {
+          let correct = 0, wrong = 0, skipped = 0;
+          QUESTIONS.forEach(q => {
+            const p = answers[q.id];
+            if (p === undefined) skipped++; else if (p === q.ans) correct++; else wrong++;
+          });
+          const score10 = ((correct / TOTAL_Q) * 10).toFixed(2);
+          headerMeta = `Student: <strong>${escapeHtml(sName)}</strong> · Class: ${escapeHtml(sClass)} · ID: ${escapeHtml(sId)}<br/>Submitted: ${escapeHtml(state.submittedAt || new Date().toLocaleString())} · Time: ${formatTime(state.timeSpentSec)} / ${TOTAL_MINUTES}:00`;
+          summaryBlock = `
+            <div class="pr-box"><strong>TOTAL SCORE: ${correct}/${TOTAL_Q} correct · ${score10} / 10.00</strong> (Correct: ${correct} · Wrong: ${wrong} · Skipped: ${skipped})</div>
+            <table class="pr-table">
+              <thead><tr><th>Part</th><th>Qs</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Accuracy</th></tr></thead>
+              <tbody>${SECTIONS.map(sec => {
+                const qs = QUESTIONS.filter(q => q.section === sec.key);
+                let c = 0, w = 0, s = 0;
+                qs.forEach(q => { const p = answers[q.id]; if (p === undefined) s++; else if (p === q.ans) c++; else w++; });
+                return `<tr><td>${sec.label}</td><td>${qs.length}</td><td>${c}</td><td>${w}</td><td>${s}</td><td>${Math.round(c / qs.length * 100)}%</td></tr>`;
+              }).join('')}</tbody>
+            </table>`;
+        } else {
+          headerMeta = `OFFICIAL ANSWER KEY &amp; EXPLANATIONS · Mã đề 003<br/>${escapeHtml(BRAND.copyright)}`;
+          summaryBlock = `<div class="pr-key-grid">${QUESTIONS.map(q => `<div class="pr-key-cell"><strong>${q.id}.</strong> ${LETTERS[q.ans]}</div>`).join('')}</div>`;
+        }
+
+        const bodyHtml = QUESTIONS.map(q => {
+          const p = isSubmission ? answers[q.id] : q.ans;
+          const statusStr = isSubmission
+            ? (p === undefined ? 'Skipped' : (p === q.ans ? `✓ ${LETTERS[p]}` : `✗ Chose ${LETTERS[p]} (Ans: ${LETTERS[q.ans]})`))
+            : `Ans: ${LETTERS[q.ans]}`;
+          const collocStr = q.colloc && q.colloc.length ? `<br/><em>Colloc:</em> ${q.colloc.map(c => `${escapeHtml(c[0])} (${escapeHtml(c[1])})`).join('; ')}` : '';
+          const vocabStr = q.vocab && q.vocab.length ? `<br/><em>Vocab:</em> ${q.vocab.map(v => `${escapeHtml(v[0])} (${escapeHtml(v[1])})`).join('; ')}` : '';
+          return `
+            <div class="pr-q">
+              <div><strong>Question ${q.id}.</strong> ${q.stem} <span style="font-family:Inter,sans-serif;font-size:8pt;font-weight:700;">[${statusStr}]</span></div>
+              <div style="font-size:8.6pt;color:#444;font-style:italic;margin:1px 0;">${q.viStem}</div>
+              <div style="font-size:8.8pt;margin:2px 0;">${q.opts.map((o, i) => `<strong>${LETTERS[i]}.</strong> ${escapeHtml(o)}`).join(' &nbsp;&nbsp; ')}</div>
+              <div class="pr-exp"><strong>${LETTERS[q.ans]}.</strong> ${escapeHtml(q.exp)}${q.trap ? ` <strong>[TRAP]</strong> ${escapeHtml(q.trap)}` : ''}${collocStr}${vocabStr}</div>
+            </div>`;
+        }).join('');
+
+        area.innerHTML = `
+          <div class="pr-watermark">${escapeHtml(BRAND.watermark)}</div>
+          <div class="pr-inner">
+            <div class="pr-header">
+              <div><div class="pr-meta">${escapeHtml(BRAND.copyright)}</div><h1>${escapeHtml(BRAND.examTitle)}</h1></div>
+              <div class="pr-meta" style="text-align:right;">${headerMeta}</div>
+            </div>
+            ${summaryBlock}
+            ${bodyHtml}
+            <div class="pr-footer">${escapeHtml(BRAND.copyright)} · Tài liệu luyện thi THPT Quốc gia Tiếng Anh (Mã đề 003)</div>
+          </div>`;
+        printWithTitle(isSubmission ? 'THPTQG_Antonyms_Ma003_Submission_Report' : 'THPTQG_Antonyms_Ma003_Answer_Key');
+      }
+
+      /* ===== WIRE EVENTS ===== */
+      function bindEvents() {
+        $('heroBrandBadge').textContent = `© ${BRAND.year} ${BRAND.name}`;
+        $('timerToggleBtn').addEventListener('click', () => {
+          state.timerRunning = !state.timerRunning;
+          $('timerToggleBtn').textContent = state.timerRunning ? '❚❚' : '▶';
+          showToast(state.timerRunning ? 'Timer resumed' : 'Timer paused');
+        });
+        $('soundToggleBtn').addEventListener('click', () => {
+          state.soundOn = !state.soundOn;
+          $('soundToggleBtn').textContent = state.soundOn ? 'Sound ON' : 'Sound OFF';
+          $('soundToggleBtn').classList.toggle('active', state.soundOn);
+        });
+        $('answerKeyPdfBtn').addEventListener('click', () => printReport('key'));
+        $('fullscreenBtn').addEventListener('click', () => {
+          if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+          else document.exitFullscreen?.().catch(() => {});
+        });
+
+        $('modeTestBtn').addEventListener('click', () => {
+          if (state.mode === 'test') return;
+          cacheCurrentQuestionHL();
+          state.mode = 'test'; state.reviewWrongOnly = false;
+          state.showingResults = state.modeState.test.submitted;
+          renderAll();
+        });
+        $('modePracticeBtn').addEventListener('click', () => {
+          if (state.mode === 'practice') return;
+          cacheCurrentQuestionHL();
+          state.mode = 'practice'; state.reviewWrongOnly = false; state.showingResults = false;
+          renderAll();
+        });
+        $('viewFocusBtn').addEventListener('click', () => {
+          cacheCurrentQuestionHL(); state.view = 'focus'; state.showingResults = false; renderAll();
+        });
+        $('viewPaperBtn').addEventListener('click', () => {
+          cacheCurrentQuestionHL(); state.view = 'paper'; state.showingResults = false; renderAll();
+        });
+        $('bilingualToggleBtn').addEventListener('click', toggleGlobalBilingual);
+
+        $('submitTestBtn').addEventListener('click', () => submitTest(false));
+        $('submitBottomBtn').addEventListener('click', () => submitTest(false));
+        $('submitOmrBtn').addEventListener('click', () => submitTest(false));
+        $('resultsSummaryBtn').addEventListener('click', () => { state.showingResults = true; renderAll(); });
+        $('exportPdfBtn').addEventListener('click', () => printReport('submission'));
+        $('resExportPdfBtn').addEventListener('click', () => printReport('submission'));
+
+        const enterReviewWrong = () => {
+          const list = getWrongOrSkippedIndices();
+          if (!list.length) return;
+          state.reviewWrongOnly = true; state.showingResults = false;
+          state.view = 'focus'; state.currentIdx = list[0]; renderAll();
+        };
+        $('reviewWrongBtn').addEventListener('click', enterReviewWrong);
+        $('resReviewWrongBtn').addEventListener('click', enterReviewWrong);
+        $('resReviewAllBtn').addEventListener('click', () => {
+          state.reviewWrongOnly = false; state.showingResults = false;
+          state.view = 'focus'; state.currentIdx = 0; renderAll();
+        });
+        $('exitReviewBtn').addEventListener('click', () => { state.reviewWrongOnly = false; renderStatusBar(); });
+
+        const handleReset = async () => {
+          const ok = await openDialog({
+            title: 'Reset All Progress?',
+            message: 'This will clear all answers in the current mode and reset the timer if in Test Mode. Your Vocab Notebook stays saved.',
+            showCancel: true, okText: 'Reset All'
+          });
+          if (!ok) return;
+          if (state.mode === 'test') {
+            state.modeState.test = { answers: {}, submitted: false };
+            state.timerLeft = TOTAL_SECONDS; state.showingResults = false; startTimer();
+          } else {
+            state.modeState.practice = { answers: {}, revealed: {} };
+          }
+          state.bilingualGlobal = false;
+          state.bilingualOpen = {};
+          state.questionHL = {};
+          state.reviewWrongOnly = false;
+          state.currentIdx = 0;
+          renderAll();
+          showToast('Reset complete (Bilingual reset to HIDE).');
+        };
+        $('resetAllBtn').addEventListener('click', handleReset);
+        $('resResetBtn').addEventListener('click', handleReset);
+
+        ['stuName', 'stuClass', 'stuId'].forEach(id => {
+          $(id).addEventListener('input', () => { if (state.view === 'paper') renderPaperView(); });
+        });
+
+        $('sectionTabs').addEventListener('click', e => {
+          const btn = e.target.closest('.sec-tab'); if (!btn) return;
+          const idx = QUESTIONS.findIndex(q => q.section === btn.dataset.sec);
+          if (idx >= 0) goToQuestion(idx);
+        });
+        $('pillsGrid').addEventListener('click', e => {
+          const btn = e.target.closest('.q-pill'); if (!btn) return;
+          goToQuestion(Number(btn.dataset.qidx));
+        });
+
+        $('prevBtn').addEventListener('click', () => stepQuestion(-1));
+        $('nextBtn').addEventListener('click', () => stepQuestion(1));
+        $('showAnsBtn').addEventListener('click', () => {
+          state.modeState.practice.revealed[QUESTIONS[state.currentIdx].id] = true;
+          renderFocusView(); renderStatusBar();
+        });
+        $('openVocabBtn').addEventListener('click', () => openVocabModal());
+
+        $('questionPane').addEventListener('click', e => {
+          const viBtn = e.target.closest('[data-toggle-qvi]');
+          if (viBtn) { toggleSingleBilingual(Number(viBtn.dataset.toggleQvi)); return; }
+          const saveBtn = e.target.closest('.chip-save-btn');
+          if (saveBtn) {
+            if (addVocabEntry({ word: saveBtn.dataset.saveWord, cat: saveBtn.dataset.saveCat, meaning: saveBtn.dataset.saveMean, qNum: Number(saveBtn.dataset.saveQ) })) {
+              saveBtn.classList.add('saved'); saveBtn.textContent = '✓';
+            }
+            return;
+          }
+          const optBtn = e.target.closest('.opt-btn');
+          if (optBtn && !optBtn.disabled) selectOption(QUESTIONS[state.currentIdx].id, Number(optBtn.dataset.opt));
+        });
+
+        $('paperSheet').addEventListener('click', e => {
+          const viBtn = e.target.closest('[data-toggle-qvi]');
+          if (viBtn) { toggleSingleBilingual(Number(viBtn.dataset.toggleQvi)); return; }
+          const saveBtn = e.target.closest('.chip-save-btn');
+          if (saveBtn) {
+            if (addVocabEntry({ word: saveBtn.dataset.saveWord, cat: saveBtn.dataset.saveCat, meaning: saveBtn.dataset.saveMean, qNum: Number(saveBtn.dataset.saveQ) })) {
+              saveBtn.classList.add('saved'); saveBtn.textContent = '✓';
+            }
+            return;
+          }
+          const optBtn = e.target.closest('.paper-opt');
+          if (optBtn && !optBtn.disabled) {
+            const qId = Number(optBtn.dataset.pq);
+            state.currentIdx = QUESTIONS.findIndex(q => q.id === qId);
+            selectOption(qId, Number(optBtn.dataset.popt));
+          }
+        });
+
+        $('omrBody').addEventListener('click', e => {
+          const bub = e.target.closest('.omr-bubble');
+          if (bub && !bub.disabled) {
+            const qId = Number(bub.dataset.omrq);
+            state.currentIdx = QUESTIONS.findIndex(q => q.id === qId);
+            selectOption(qId, Number(bub.dataset.omropt));
+            return;
+          }
+          const row = e.target.closest('.omr-row');
+          if (row) goToQuestion(QUESTIONS.findIndex(q => q.id === Number(row.dataset.omrjump)));
+        });
+
+        ['focusHlBar', 'paperHlBar'].forEach(id => {
+          $(id).addEventListener('click', e => {
+            const btn = e.target.closest('button'); if (!btn) return;
+            const act = btn.dataset.act;
+            if (act === 'toggle-hl') {
+              state.hlActive = !state.hlActive; state.eraserOn = false;
+              document.body.classList.remove('eraser-on'); renderHlToolbars();
+              showToast(state.hlActive ? `Highlighter ON (${state.hlColor})` : 'Highlighter OFF');
+            } else if (act === 'color') {
+              state.hlColor = btn.dataset.color; state.hlActive = true; state.eraserOn = false;
+              document.body.classList.remove('eraser-on'); renderHlToolbars();
+            } else if (act === 'eraser') {
+              state.eraserOn = !state.eraserOn;
+              document.body.classList.toggle('eraser-on', state.eraserOn); renderHlToolbars();
+              showToast(state.eraserOn ? 'Eraser ON: click any highlight to remove' : 'Eraser OFF');
+            } else if (act === 'vocab') {
+              openVocabModal(window.getSelection()?.toString().trim() || '');
+            }
+          });
+          $(id).addEventListener('dblclick', e => {
+            if (!e.target.closest('[data-act="eraser"]')) return;
+            if (state.view === 'focus') { delete state.questionHL[QUESTIONS[state.currentIdx].id]; renderFocusView(); showToast('Cleared highlights in current question.'); }
+            else { state.questionHL = {}; renderPaperView(); showToast('Cleared all highlights.'); }
+          });
+        });
+
+        document.addEventListener('click', e => {
+          const mk = e.target.closest('mark.user-hl');
+          if (mk && state.eraserOn) {
+            const parent = mk.parentNode;
+            while (mk.firstChild) parent.insertBefore(mk.firstChild, mk);
+            parent.removeChild(mk); parent.normalize(); cacheCurrentQuestionHL();
+          }
+        });
+        document.addEventListener('mouseup', checkSelectionForTooltip);
+        $('selectionTooltip').addEventListener('click', e => {
+          const dot = e.target.closest('.sel-dot');
+          if (dot) { applyHighlight(dot.dataset.hl); return; }
+          if (e.target.closest('#selSaveBtn')) {
+            const selText = window.getSelection()?.toString().trim() || '';
+            hideSelectionTooltip(); openVocabModal(selText);
+          }
+        });
+
+        document.querySelectorAll('[data-close]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (btn.dataset.close === 'vocabModal') stopSpeech();
+            $(btn.dataset.close).classList.remove('open');
+          });
+        });
+        document.querySelectorAll('.modal-backdrop').forEach(bd => {
+          bd.addEventListener('click', e => {
+            if (e.target === bd) { if (bd.id === 'vocabModal') stopSpeech(); bd.classList.remove('open'); }
+          });
+        });
+
+        $('vocabAddForm').addEventListener('submit', e => {
+          e.preventDefault();
+          const word = $('vWordInput').value.trim();
+          const cat = $('vCatInput').value;
+          const meaning = $('vMeaningInput').value.trim();
+          const context = $('vocabModal').dataset.context || '';
+          const qNum = QUESTIONS[state.currentIdx]?.id || null;
+          if (addVocabEntry({ word, cat, meaning, context, qNum })) {
+            $('vWordInput').value = ''; $('vMeaningInput').value = ''; $('vocabModal').dataset.context = '';
+            renderVocabModal();
+          }
+        });
+        $('vocabFilterTabs').addEventListener('click', e => {
+          const btn = e.target.closest('.sec-tab'); if (!btn) return;
+          stopSpeech(); state.vocabFilter = btn.dataset.vcat; renderVocabModal();
+        });
+        document.querySelectorAll('[data-tts-lang]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.ttsLang = btn.dataset.ttsLang; saveTtsPrefs(); updateTtsUI();
+            showToast(`Voice accent: ${state.ttsLang === 'en-GB' ? 'British (UK)' : 'American (US)'}`);
+          });
+        });
+        document.querySelectorAll('[data-tts-rate]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.ttsRate = Number(btn.dataset.ttsRate); saveTtsPrefs(); updateTtsUI();
+            showToast(`Playback speed: ${state.ttsRate === 0.75 ? '0.75× (Slow)' : '1.0× (Normal)'}`);
+          });
+        });
+        $('vReadAllBtn').addEventListener('click', () => readAllVocab());
+        $('vocabList').addEventListener('click', e => {
+          const sb = e.target.closest('[data-vspeak]');
+          if (sb) { speakSingleVocab(sb.dataset.vspeak); return; }
+          const del = e.target.closest('[data-vdel]'); if (!del) return;
+          if (state.ttsSpeakingId === del.dataset.vdel || state.ttsReadingAll) stopSpeech();
+          state.vocab = state.vocab.filter(v => v.id !== del.dataset.vdel);
+          saveVocabStore(); renderVocabModal();
+        });
+        $('vocabList').addEventListener('input', e => {
+          const inp = e.target.closest('[data-vmean]'); if (!inp) return;
+          const item = state.vocab.find(v => v.id === inp.dataset.vmean);
+          if (item) { item.meaning = inp.value; saveVocabStore(); }
+        });
+        $('vCopyAllBtn').addEventListener('click', () => {
+          const txt = state.vocab.map(v => `${v.word} [${v.cat}]${v.qNum ? ` (Q${v.qNum})` : ''} — ${v.meaning}`).join('\n');
+          const ta = document.createElement('textarea'); ta.value = txt;
+          document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+          showToast('Copied all vocabulary to clipboard.');
+        });
+        $('vExportTxtBtn').addEventListener('click', () => {
+          const txt = state.vocab.map(v => `${v.word} [${v.cat}]${v.qNum ? ` (Q${v.qNum})` : ''} — ${v.meaning}`).join('\n');
+          downloadFile('THPTQG_Antonyms_Ma003_Vocab.txt', txt, 'text/plain;charset=utf-8');
+        });
+        $('vExportCsvBtn').addEventListener('click', () => {
+          const rows = [['Word/Phrase', 'Category', 'Question', 'Meaning']];
+          state.vocab.forEach(v => rows.push([v.word, v.cat, v.qNum ? `Q${v.qNum}` : '', v.meaning]));
+          const csv = '\uFEFF' + rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(',')).join('\n');
+          downloadFile('THPTQG_Antonyms_Ma003_Vocab.csv', csv, 'text/csv;charset=utf-8');
+        });
+        $('vExportPdfBtn').addEventListener('click', () => printVocabPdf());
+        $('vClearAllBtn').addEventListener('click', async () => {
+          if (!state.vocab.length) return;
+          const ok = await openDialog({ title: 'Clear Vocabulary Notebook?', message: 'Delete all saved vocabulary entries for this test?', showCancel: true, okText: 'Clear All' });
+          if (!ok) return;
+          stopSpeech(); state.vocab = []; saveVocabStore(); renderVocabModal();
+        });
+
+        /* Keyboard Shortcuts */
+        document.addEventListener('keydown', e => {
+          const tag = document.activeElement?.tagName;
+          if (e.key === 'Escape') {
+            stopSpeech();
+            $('vocabModal').classList.remove('open');
+            $('dialogModal').classList.remove('open');
+            hideSelectionTooltip();
+            return;
+          }
+          if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+          const low = e.key.toLowerCase();
+          if (e.key === 'ArrowLeft') { e.preventDefault(); stepQuestion(-1); }
+          else if (e.key === 'ArrowRight') { e.preventDefault(); stepQuestion(1); }
+          else if (['a', 'b', 'c', 'd'].includes(low) && state.view === 'focus' && !state.showingResults) {
+            selectOption(QUESTIONS[state.currentIdx].id, LETTERS.indexOf(low.toUpperCase()));
+          } else if (e.key === ' ' && state.mode === 'practice' && state.view === 'focus') {
+            e.preventDefault();
+            state.modeState.practice.revealed[QUESTIONS[state.currentIdx].id] = true;
+            renderFocusView(); renderStatusBar();
+          } else if (low === 't' && isBilingualAllowed()) {
+            e.preventDefault();
+            if (state.view === 'focus') toggleSingleBilingual(QUESTIONS[state.currentIdx].id);
+            else toggleGlobalBilingual();
+          } else if (low === 'h') {
+            state.hlActive = !state.hlActive; state.eraserOn = false;
+            document.body.classList.remove('eraser-on'); renderHlToolbars();
+            showToast(state.hlActive ? `Highlighter ON (${state.hlColor})` : 'Highlighter OFF');
+          } else if (low === 'v') {
+            e.preventDefault(); openVocabModal();
+          }
+        });
+      }
+
+      window.addEventListener('beforeunload', stopSpeech);
+      loadTtsPrefs();
+      bindEvents();
+      startTimer();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
